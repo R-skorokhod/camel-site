@@ -125,6 +125,7 @@ main section.on{display:block}
 .subnav a{flex:none;padding:8px 14px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--ink);font-weight:600;font-size:14px;min-height:40px;display:flex;align-items:center}
 .subnav a:hover,.subnav a:focus-visible{border-color:var(--gold);color:var(--blue)}
 #about h3[id],#about h2[id],#about .proj[id],#camels li[id]{scroll-margin-top:0}
+.tale-switch{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 8px}.tale-switch a{font:600 15px/1.2 Montserrat,sans-serif;padding:10px 18px;border:2px solid var(--blue);border-radius:999px;color:var(--blue);text-decoration:none;background:#fff}.tale-switch a[aria-selected="true"]{background:var(--blue);color:#fff;border-color:var(--blue);box-shadow:inset 0 -3px 0 var(--gold)}.tale-switch a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}.tale-pane{display:none}.tale-pane.on{display:block}
 .tale{border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:8px;margin-top:20px;background:#fff}
 .tale-video{position:relative;max-width:860px;aspect-ratio:16/9;margin:24px 0 10px;border-radius:14px;overflow:hidden;background:#0d1230}.tale-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.tale-video-cap{margin:0 0 24px;font-size:.95em}
 .tale summary{cursor:pointer;padding:24px;list-style:none}.tale summary::-webkit-details-marker{display:none}
@@ -331,7 +332,9 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 </ol>
 <figure style="margin:24px 0 0"><img src="/kalima2.jpg" width="675" height="900" alt="Каліма в перші дні біля нової огорожі" style="border-radius:8px"><figcaption class="cap"><span class="u">Перші дні Каліми в нас</span></figcaption></figure>
 </div>
-<h3 id="tales" style="margin-top:56px"><span class="u">Казки про Каліму та її родину</span></h3>
+<h3 id="tales" style="margin-top:56px"><span class="u">Казки</span></h3>
+<div class="tale-switch" role="tablist"><a href="#tales-polissia" data-pane="tales-polissia" role="tab" aria-selected="true"><span class="u">Казки Полісся</span></a><a href="#tales-sufi" data-pane="tales-sufi" role="tab" aria-selected="false"><span class="u">Суфійські казки</span></a></div>
+<div class="tale-pane on" id="tales-polissia" role="tabpanel">
 <p><span class="u">Тут живуть казки про верблюдицю Каліму, вівчарку Макса, ворона Лакі, хранителя Полісся Василіска та всіх, хто поруч із ними. Казки для дітей і дорослих — про дружбу, караванні шляхи і верблюжу пошту.</span></p>
 <div class="tale-video"><iframe src="https://www.youtube-nocookie.com/embed/fRscYdAg88Q?cc_load_policy=1" title="Легкою ходою — казка на ніч українською" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 <p class="tale-video-cap"><span class="u">Мультфільм за казкою «Легкою ходою», 17 хвилин.</span> <a href="https://www.youtube.com/@kazky.polissia"><span class="u">Більше казок на каналі «Казки Полісся»</span></a></p>
@@ -567,6 +570,10 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 </div>
 </details>
 <div class="dirs" id="tales-list">
+<div class="dir"><h3><span class="u">Наступна казка вже в дорозі</span></h3><p><span class="u">Нові казки з'являтимуться тут одна за одною. Заходьте частіше!</span></p></div>
+</div>
+</div>
+<div class="tale-pane" id="tales-sufi" role="tabpanel">
 <details class="tale" id="tale-okean-lyubyt-ranok">
 <summary><h3><span class="u">Океан любить ранок</span></h3><p><span class="u">Казка-дорога про Миролюба, Суфія і дядька з Чернівців</span></p><b class="more"><span class="u">Читати казку</span></b><b class="less"><span class="u">Згорнути</span></b></summary>
 <div class="txt">
@@ -690,7 +697,6 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 </div>
 </div>
 </details>
-<div class="dir"><h3><span class="u">Наступна казка вже в дорозі</span></h3><p><span class="u">Нові казки з'являтимуться тут одна за одною. Заходьте частіше!</span></p></div>
 </div>
 <h3 id="projects" style="margin-top:48px"><span class="u">Що далі</span></h3>
 <div class="proj"><h3><span class="u">Галузь верблюдівництва</span></h3><p><span class="u">Ділитися досвідом утримання, розведення й догляду, щоб верблюди з'являлися в інших господарствах України.</span></p></div>
@@ -757,7 +763,8 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 {
 const btns=[...document.querySelectorAll('#m-lang a')];
 const pages=[...document.querySelectorAll('main section')].map(s=>s.id);
-function show(){let id=(location.hash||'#home').slice(1);let target=null;if(!pages.includes(id)){const el=document.getElementById(id);const sec=el&&el.closest('main section');if(sec){target=el;id=sec.id}else id='home'}document.querySelectorAll('main section').forEach(s=>s.classList.toggle('on',s.id===id));document.querySelectorAll('.tabs a').forEach(a=>{if(a.getAttribute('href')==='#'+id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});if(target)target.scrollIntoView({block:'start'});else window.scrollTo(0,0)}
+function talePane(){const h=location.hash.slice(1),el=h&&document.getElementById(h),p=el&&(el.classList.contains('tale-pane')?el:el.closest('.tale-pane'));if(!p)return;document.querySelectorAll('.tale-pane').forEach(x=>x.classList.toggle('on',x===p));document.querySelectorAll('.tale-switch a').forEach(a=>a.setAttribute('aria-selected',a.dataset.pane===p.id?'true':'false'))}
+function show(){talePane();let id=(location.hash||'#home').slice(1);let target=null;if(!pages.includes(id)){const el=document.getElementById(id);const sec=el&&el.closest('main section');if(sec){target=el;id=sec.id}else id='home'}document.querySelectorAll('main section').forEach(s=>s.classList.toggle('on',s.id===id));document.querySelectorAll('.tabs a').forEach(a=>{if(a.getAttribute('href')==='#'+id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});if(target&&target.classList.contains('tale-pane'))target=document.getElementById('tales');if(target)target.scrollIntoView({block:'start'});else window.scrollTo(0,0)}
 const lbtn=document.getElementById('lb-lang'),menu=document.getElementById('m-lang');
 function openMenu(o){menu.hidden=!o;lbtn.setAttribute('aria-expanded',o?'true':'false')}
 lbtn.addEventListener('click',()=>openMenu(menu.hidden));
