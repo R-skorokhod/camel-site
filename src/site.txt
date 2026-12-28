@@ -147,6 +147,7 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <a href="#research"><span class="u">Дослідження</span><span class="r">Исследования</span><span class="e">Research</span><span class="pt">Investigação</span></a>
 <a href="#camels"><span class="u">Про верблюдів</span><span class="r">О верблюдах</span><span class="e">About camels</span><span class="pt">Sobre os camelos</span></a>
 <a href="#genre"><span class="u">Жанр І</span><span class="r">Жанр И</span><span class="e">The And Genre</span><span class="pt">Género E</span></a>
+<a href="#drawings"><span class="u">Малюнки</span><span class="r">Рисунки</span><span class="e">Drawings</span><span class="pt">Desenhos</span></a>
 <a href="#no-business"><span class="u">Бізнес не пропонувати</span><span class="r">Бизнес не предлагать</span><span class="e">No Business Offers</span><span class="pt">Negócios, não</span></a>
 <a href="#about"><span class="u">Про нас</span><span class="r">О нас</span><span class="e">About us</span><span class="pt">Sobre nós</span></a>
 </div></nav>
@@ -1348,6 +1349,13 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <div class="dirs" id="tales-list">
 <div class="dir"><h3><span class="u">Наступна казка вже в дорозі</span><span class="r">Следующая сказка уже в пути</span><span class="e">The next tale is on its way</span><span class="pt">O próximo conto já vem a caminho</span></h3><p><span class="u">Нові казки з'являтимуться тут одна за одною. Заходьте частіше!</span><span class="r">Новые сказки будут появляться здесь одна за другой. Заходите почаще!</span><span class="e">New tales will appear here one by one. Come back soon!</span><span class="pt">Novos contos vão aparecer aqui, um após outro. Volte mais vezes!</span></p></div>
 </div>
+</div></section>
+
+<section id="drawings"><div class="w">
+<div class="crumb"><span class="u">Малюнки</span><span class="r">Рисунки</span><span class="e">Drawings</span><span class="pt">Desenhos</span></div>
+<h2><span class="u">Малюнки каравану Скорохода</span><span class="r">Рисунки каравана Скорохода</span><span class="e">Drawings of Skorokhod's Caravan</span><span class="pt">Desenhos da caravana de Skorokhod</span></h2>
+<p><span class="u">Казки про Каліму в малюнках. У кожному малюнку — одна думка і один крок каравану: від Шаоліня до Болівії.</span><span class="r">Сказки о Калиме в рисунках. В каждом рисунке — одна мысль и один шаг каравана: от Шаолиня до Боливии.</span><span class="e">Tales of Kalima in pictures. Each drawing holds one thought and one step of the caravan, from Shaolin to Bolivia.</span><span class="pt">Contos da Kalima em desenhos. Cada desenho guarda uma ideia e um passo da caravana, de Shaolin à Bolívia.</span></p>
+<figure style="max-width:720px;margin:28px 0 0"><img src="drawing-1.jpg" width="1200" height="1274" style="width:100%;height:auto" alt="Малюнок: Каліма лежить на поліському лузі, на обрії гори й пагода Шаоліня" loading="lazy"><figcaption><span class="u">№ 1. Каліма. Початок шляху. Поліський луг, а на обрії вже видно Шаолінь</span><span class="r">№ 1. Калима. Начало пути. Полесский луг, а на горизонте уже виден Шаолинь</span><span class="e">No. 1. Kalima. The journey begins. A meadow in Polissia, with Shaolin already on the horizon</span><span class="pt">N.º 1. Kalima. O início do caminho. Um prado da Polésia e, no horizonte, já se vê Shaolin</span></figcaption></figure>
 </div></section>
 
 <section id="no-business"><div class="w">
