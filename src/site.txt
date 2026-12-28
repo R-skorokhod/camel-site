@@ -118,6 +118,7 @@ main section.on{display:block}
 .subnav a{flex:none;padding:8px 14px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--ink);font-weight:600;font-size:14px;min-height:40px;display:flex;align-items:center}
 .subnav a:hover,.subnav a:focus-visible{border-color:var(--gold);color:var(--blue)}
 #about h3[id],#about h2[id],#about .proj[id],#camels li[id]{scroll-margin-top:0}
+.tale-switch{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 8px}.tale-switch a{font:600 15px/1.2 Montserrat,sans-serif;padding:10px 18px;border:2px solid var(--blue);border-radius:999px;color:var(--blue);text-decoration:none;background:#fff}.tale-switch a[aria-selected="true"]{background:var(--blue);color:#fff;border-color:var(--blue);box-shadow:inset 0 -3px 0 var(--gold)}.tale-switch a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}.tale-pane{display:none}.tale-pane.on{display:block}
 .tale{border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:8px;margin-top:20px;background:#fff}
 .tale-video{position:relative;max-width:860px;aspect-ratio:16/9;margin:24px 0 10px;border-radius:14px;overflow:hidden;background:#0d1230}.tale-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.tale-video-cap{margin:0 0 24px;font-size:.95em}
 .tale summary{cursor:pointer;padding:24px;list-style:none}.tale summary::-webkit-details-marker{display:none}
@@ -413,20 +414,16 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <div class="crumb"><span class="u">Про верблюдів</span><span class="r">О верблюдах</span><span class="e">About camels</span><span class="pt">Sobre os camelos</span></div>
 <h2><span class="u">Чому верблюд витримає українську зиму</span><span class="r">Почему верблюд выдержит украинскую зиму</span><span class="e">Why a camel can handle a Ukrainian winter</span><span class="pt">Porque é que um camelo aguenta o inverno ucraniano</span></h2>
 <p><span class="u">Каліма — двогорба верблюдиця (бактріан). Цей вид пристосований до суворого континентального клімату.</span><span class="r">Калима — двугорбая верблюдица (бактриан). Этот вид приспособлен к суровому континентальному климату.</span><span class="e">Kalima is a two-humped Bactrian camel, a species adapted to harsh continental climates.</span><span class="pt">A Kalima é uma camela-bactriana, de duas bossas, uma espécie adaptada a climas continentais rigorosos.</span></p>
-<div class="facts">
-<div class="fact"><b>−40°C</b><span class="u">Двогорбі верблюди родом зі степів Центральної Азії, де морози сильніші за наші. Взимку в них відростає густа вовна.</span><span class="r">Двугорбые верблюды родом из степей Центральной Азии, где морозы сильнее наших. Зимой у них отрастает густая шерсть.</span><span class="e">Bactrian camels come from the Central Asian steppe, where winters are harsher than ours. They grow a thick winter coat.</span><span class="pt">Os camelos-bactrianos vêm das estepes da Ásia Central, onde os invernos são mais rigorosos do que os nossos. Criam uma pelagem espessa para o inverno.</span></div>
-<div class="fact"><b><span class="u">Жир</span><span class="r">Жир</span><span class="e">Fat</span><span class="pt">Gordura</span></b><span class="u">У горбах не вода, а жир — запас енергії на голодні часи.</span><span class="r">В горбах не вода, а жир — запас энергии на голодные времена.</span><span class="e">The humps hold fat, not water: an energy store for lean times.</span><span class="pt">As bossas guardam gordura, não água: uma reserva de energia para os tempos difíceis.</span></div>
-<div class="fact"><b>~100 <span class="u">л</span><span class="r">л</span><span class="e">L</span><span class="pt">L</span></b><span class="u">Приблизно стільки води верблюд може випити за раз після довгої перерви.</span><span class="r">Примерно столько воды верблюд может выпить за раз после долгого перерыва.</span><span class="e">About how much water a camel can drink in one go after a long gap.</span><span class="pt">É aproximadamente a água que um camelo pode beber de uma só vez após uma longa pausa.</span></div>
-<div class="fact"><b>40+</b><span class="u">Років може прожити верблюд. Дає молоко, вовну й може возити вантаж.</span><span class="r">Лет может прожить верблюд. Даёт молоко, шерсть и может возить груз.</span><span class="e">Years a camel can live. It gives milk and wool and can carry loads.</span><span class="pt">Anos que um camelo pode viver. Dá leite e lã e pode transportar carga.</span></div>
-</div>
-<p class="note" style="margin-top:14px"><span class="u">Цифри приблизні, за загальновідомими даними про двогорбих верблюдів.</span><span class="r">Цифры приблизительные, по общеизвестным данным о двугорбых верблюдах.</span><span class="e">Figures are approximate, based on commonly cited data on Bactrian camels.</span><span class="pt">Os números são aproximados e baseiam-se em dados correntes sobre os camelos-bactrianos.</span></p>
 <h3 id="blog" style="margin-top:48px"><span class="u">Цікаве про верблюдів</span><span class="r">Интересное о верблюдах</span><span class="e">Camel facts and stories</span><span class="pt">Curiosidades sobre camelos</span></h3>
 <p><span class="u">Рекорди, історії та дивовижні факти про верблюдів з усього світу.</span><span class="r">Рекорды, истории и удивительные факты о верблюдах со всего мира.</span><span class="e">Records, stories and remarkable facts about camels from around the world.</span><span class="pt">Recordes, histórias e factos surpreendentes sobre camelos de todo o mundo.</span></p>
 <ol class="tl">
+<li id="post-arctic-camel"><h3><span class="u">Верблюди в Арктиці: гігантський предок, який жив серед лісу й полярної ночі</span><span class="r">Верблюды в Арктике: гигантский предок, который жил среди леса и полярной ночи</span><span class="e">Camels in the Arctic: a giant ancestor that lived among forests and the polar night</span><span class="pt">Camelos no Ártico: um antepassado gigante que vivia entre florestas e a noite polar</span></h3><p><span class="u">Верблюда звикли вважати твариною пустелі, але батьківщина верблюдових — Північна Америка: там вони з'явилися близько 45 мільйонів років тому. На острові Елсмір у канадській Високій Арктиці палеобіологиня Канадського музею природи Наталія Рибчинська з колегами знайшла близько тридцяти уламків великогомілкової кістки віком приблизно 3,4 мільйона років. За формою кістку визначити не вдалося, тож учені порівняли збережений у ній білок колаген із 37 видами ссавців — найближчими виявилися одногорбий верблюд і викопний верблюд Paracamelus з Юкону. Ця кістка приблизно на 29% довша, ніж у сучасних верблюдів, — справжній гігант. Тоді Арктика була значно теплішою, ніж тепер, і там ріс модриновий ліс, але взимку майже шість місяців тривала темрява. Дослідники припускають, що жировий горб, такий корисний у пустелі, міг стати в пригоді й на півночі. Відкриття опублікував журнал Nature Communications у 2013 році.</span><span class="r">Верблюда привыкли считать животным пустыни, но родина верблюдовых — Северная Америка: там они появились около 45 миллионов лет назад. На острове Элсмир в канадской Высокой Арктике палеобиолог Канадского музея природы Наталья Рыбчинская с коллегами нашла около тридцати обломков большеберцовой кости возрастом примерно 3,4 миллиона лет. По форме кость определить не удалось, поэтому учёные сравнили сохранившийся в ней белок коллаген с 37 видами млекопитающих — ближе всего оказались одногорбый верблюд и ископаемый верблюд Paracamelus с Юкона. Эта кость примерно на 29% длиннее, чем у современных верблюдов, — настоящий гигант. Тогда Арктика была намного теплее, чем сейчас, и там рос лиственничный лес, но зимой почти шесть месяцев длилась темнота. Исследователи предполагают, что жировой горб, такой полезный в пустыне, мог пригодиться и на севере. Открытие опубликовал журнал Nature Communications в 2013 году.</span><span class="e">We think of the camel as a desert animal, but the camel family's homeland is North America, where it appeared about 45 million years ago. On Ellesmere Island in Canada's High Arctic, palaeobiologist Natalia Rybczynski of the Canadian Museum of Nature and her colleagues found about thirty fragments of a shin bone (tibia) roughly 3.4 million years old. The shape alone could not tell what animal it was, so the scientists compared the collagen protein preserved in it with 37 mammal species. The closest matches were the one-humped camel and Paracamelus, a fossil camel from the Yukon. The bone is about 29% longer than in modern camels: a true giant. The Arctic was much warmer then and covered in larch forest, but winters still brought almost six months of darkness. The researchers suggest that the fatty hump, so useful in the desert, may also have helped in the far north. The discovery was published in Nature Communications in 2013.</span><span class="pt">Habituámo-nos a ver o camelo como um animal do deserto, mas a pátria da família dos camelos é a América do Norte, onde surgiu há cerca de 45 milhões de anos. Na ilha de Ellesmere, no Alto Ártico canadiano, a paleobióloga Natalia Rybczynski, do Museu Canadiano da Natureza, e os seus colegas encontraram cerca de trinta fragmentos de uma tíbia com aproximadamente 3,4 milhões de anos. Pela forma não foi possível identificar o animal, por isso os cientistas compararam o colagénio conservado no osso com 37 espécies de mamíferos. As semelhanças mais próximas foram o dromedário e o Paracamelus, um camelo fóssil do Yukon. O osso é cerca de 29% mais comprido do que nos camelos atuais: um verdadeiro gigante. O Ártico era então muito mais quente e coberto de floresta de lariços, mas no inverno havia quase seis meses de escuridão. Os investigadores sugerem que a bossa de gordura, tão útil no deserto, também pode ter ajudado no extremo norte. A descoberta foi publicada na Nature Communications em 2013.</span></p><p><span class="u">Тож холод для верблюдів — не чужина. Наша Каліма спокійно зимує на Поліссі.</span><span class="r">Так что холод для верблюдов — не чужбина. Наша Калима спокойно зимует на Полесье.</span><span class="e">So the cold is nothing foreign to camels. Our Kalima spends the winter calmly in Polissia.</span><span class="pt">O frio, portanto, não é estranho aos camelos. A nossa Kalima passa o inverno tranquilamente na Políssia.</span></p><p class="note"><span class="u">Джерело: </span><span class="r">Источник: </span><span class="e">Source: </span><span class="pt">Fonte: </span><a href="https://www.nationalgeographic.com/science/article/the-giant-camels-of-the-prehistoric-high-arctic">National Geographic — The Giant Camels of the Prehistoric High Arctic</a></p></li>
+<li id="post-us-camel-corps"><h3><span class="u">Верблюжий корпус армії США: як верблюди служили в Техасі</span><span class="r">Верблюжий корпус армии США: как верблюды служили в Техасе</span><span class="e">The U.S. Army Camel Corps: when camels served in Texas</span><span class="pt">O Corpo de Camelos do Exército dos EUA: quando os camelos serviram no Texas</span></h3><p><span class="u">3 березня 1855 року Конгрес США виділив військовому міністру Джефферсону Девісу 30 000 доларів на «верблюжий експеримент»: армія хотіла перевірити, чи годяться верблюди для перевезення вантажів на посушливому південному заході країни. 15 лютого 1856 року судно USS Supply під командуванням лейтенанта Девіда Діксона Портера вирушило в дорогу з 33 верблюдами та п'ятьма арабськими погоничами на борту, а 14 травня тварини зійшли на берег в Індіанолі, Техас. 30 січня 1857 року Портер привіз ще 41 верблюда. Базою верблюдів став табір Кемп-Верде в Техасі. Експеримент перервала Громадянська війна: у лютому 1861 року табір захопили конфедерати, а 1866 року армійський інтендант у Новому Орлеані продав на аукціоні 66 верблюдів, що залишилися. Більшість потрапила до пересувних атракціонів і зоопарків, а деяких просто відпустили в пустельних краях південного заходу.</span><span class="r">3 марта 1855 года Конгресс США выделил военному министру Джефферсону Дэвису 30 000 долларов на «верблюжий эксперимент»: армия хотела проверить, годятся ли верблюды для перевозки грузов на засушливом юго-западе страны. 15 февраля 1856 года судно USS Supply под командованием лейтенанта Дэвида Диксона Портера отправилось в путь с 33 верблюдами и пятью арабскими погонщиками на борту, а 14 мая животные сошли на берег в Индианоле, Техас. 30 января 1857 года Портер привёз ещё 41 верблюда. Базой верблюдов стал лагерь Кэмп-Верде в Техасе. Эксперимент прервала Гражданская война: в феврале 1861 года лагерь захватили конфедераты, а в 1866 году армейский интендант в Новом Орлеане продал на аукционе 66 оставшихся верблюдов. Большинство попало в передвижные аттракционы и зоопарки, а некоторых просто отпустили в пустынных краях юго-запада.</span><span class="e">On 3 March 1855 the U.S. Congress gave Secretary of War Jefferson Davis $30,000 for the "camel experiment": the Army wanted to find out whether camels could carry supplies across the dry American Southwest. On 15 February 1856 the USS Supply, commanded by Lieutenant David Dixon Porter, set sail with 33 camels and five Arab handlers on board, and on 14 May the animals came ashore at Indianola, Texas. On 30 January 1857 Porter brought another 41 camels. The camels were based at Camp Verde in Texas. The Civil War cut the experiment short: in February 1861 Confederate forces took the camp, and in 1866 the Army Quartermaster at New Orleans sold the 66 remaining camels at auction. Most went to carnivals and zoos, and some were simply turned loose in the wild Southwest.</span><span class="pt">A 3 de março de 1855, o Congresso dos EUA atribuiu ao secretário da Guerra Jefferson Davis 30 000 dólares para a «experiência dos camelos»: o Exército queria saber se os camelos serviam para transportar cargas no árido sudoeste do país. A 15 de fevereiro de 1856, o navio USS Supply, comandado pelo tenente David Dixon Porter, partiu com 33 camelos e cinco tratadores árabes a bordo, e a 14 de maio os animais desembarcaram em Indianola, no Texas. A 30 de janeiro de 1857, Porter trouxe mais 41 camelos. A base dos camelos foi o acampamento de Camp Verde, no Texas. A Guerra Civil interrompeu a experiência: em fevereiro de 1861 os confederados tomaram o acampamento e, em 1866, o intendente do Exército em Nova Orleães vendeu em leilão os 66 camelos que restavam. A maioria foi parar a feiras ambulantes e jardins zoológicos, e alguns foram simplesmente soltos nas terras áridas do sudoeste.</span></p><p><span class="u">Для Америки верблюди тоді були новою справою — так само, як сьогодні верблюдівництво для України.</span><span class="r">Для Америки верблюды тогда были новым делом — так же, как сегодня верблюдоводство для Украины.</span><span class="e">Camels were something new for America back then, just as camel farming is for Ukraine today.</span><span class="pt">Os camelos eram então uma novidade para a América, tal como a criação de camelos o é hoje para a Ucrânia.</span></p><p class="note"><span class="u">Джерело: </span><span class="r">Источник: </span><span class="e">Source: </span><span class="pt">Fonte: </span><a href="https://www.army.mil/article/19778/HUMP_2_3_4__Marching_into_History_with_the_U_S__Camel_Corps_/">U.S. Army (army.mil) — Hump 2, 3, 4: Marching into History with the U.S. Camel Corps</a></p></li>
 <li id="post-sand-eyes"><h3><span class="u">Третя повіка, довгі вії і ніс, що зачиняється: як верблюд захищається від піску</span><span class="r">Третье веко, длинные ресницы и нос, который закрывается: как верблюд защищается от песка</span><span class="e">A third eyelid, long lashes and a nose that shuts: how a camel keeps the sand out</span><span class="pt">Uma terceira pálpebra, pestanas compridas e um nariz que se fecha: como o camelo se protege da areia</span></h3><p><span class="u">У пустелі вітер несе пісок і пил просто в обличчя, і верблюд має від цього цілий набір захисту. Перший — довгі вії. Дослідники з'ясували, що у ссавців найкраще оберігають око вії завдовжки приблизно третину його ширини; очі у верблюда великі, тому й вії такі довгі. Другий — третя повіка, тонка мигальна перетинка: вона, за словами Лондонського музею природознавства, змітає пісок з ока, «як двірник на лобовому склі». Таку робочу третю повіку мають також коти, тюлені, птахи й плазуни. Третій — ніздрі: верблюд може повністю їх закрити, щоб пісок і пил не потрапляли в ніс.</span><span class="r">В пустыне ветер несёт песок и пыль прямо в лицо, и у верблюда от этого целый набор защиты. Первая — длинные ресницы. Исследователи выяснили, что у млекопитающих лучше всего защищают глаз ресницы длиной примерно в треть его ширины; глаза у верблюда большие, поэтому и ресницы такие длинные. Вторая — третье веко, тонкая мигательная перепонка: она, по словам Лондонского музея естествознания, сметает песок с глаза, «как дворник на лобовом стекле». Такое рабочее третье веко есть также у кошек, тюленей, птиц и рептилий. Третья — ноздри: верблюд может полностью их закрыть, чтобы песок и пыль не попадали в нос.</span><span class="e">In the desert the wind blows sand and dust straight into the face, and a camel has a whole set of defences against it. The first is its long eyelashes. Researchers found that in mammals the lashes that protect the eye best are about one third as long as the eye is wide; a camel's eyes are large, so its lashes are long too. The second is a third eyelid, a thin nictitating membrane that, in the words of London's Natural History Museum, sweeps sand out of the eye "like a windscreen wiper". Cats, seals, birds and reptiles also have a working third eyelid. The third is the nostrils: a camel can close them completely to keep sand and dirt out of its nose.</span><span class="pt">No deserto o vento atira areia e pó diretamente à cara, e o camelo tem todo um conjunto de defesas contra isso. A primeira são as pestanas compridas. Os investigadores descobriram que, nos mamíferos, as pestanas que melhor protegem o olho têm cerca de um terço da largura do olho; os olhos do camelo são grandes, por isso as pestanas também são compridas. A segunda é uma terceira pálpebra, uma membrana nictitante fina que, nas palavras do Museu de História Natural de Londres, varre a areia do olho «como um limpa-para-brisas». Os gatos, as focas, as aves e os répteis também têm uma terceira pálpebra funcional. A terceira são as narinas: o camelo consegue fechá-las por completo para impedir que a areia e o pó lhe entrem no nariz.</span></p><p><span class="u">Третя повіка є в кожного верблюда — і в нашої Каліми теж.</span><span class="r">Третье веко есть у каждого верблюда — и у нашей Калимы тоже.</span><span class="e">Every camel has a third eyelid, and so does our Kalima.</span><span class="pt">Todos os camelos têm uma terceira pálpebra, e a nossa Kalima também.</span></p><p class="note"><span class="u">Джерело: </span><span class="r">Источник: </span><span class="e">Source: </span><span class="pt">Fonte: </span><a href="https://www.nhm.ac.uk/discover/how-do-camels-survive-in-deserts.html">Natural History Museum, London — How do camels survive in deserts?</a></p></li>
 <li id="post-oval-blood"><h3><span class="u">Чому верблюд може випити 113 літрів води за 13 хвилин</span><span class="r">Почему верблюд может выпить 113 литров воды за 13 минут</span><span class="e">How a camel can drink 113 litres of water in 13 minutes</span><span class="pt">Como um camelo consegue beber 113 litros de água em 13 minutos</span></h3><p><span class="u">У людини та майже всіх ссавців червоні кров'яні тільця (еритроцити) круглі. А у верблюдів вони овальні — і це одна з їхніх головних «пустельних» таємниць. Овальні клітини допомагають крові текти по судинах навіть тоді, коли тварині довго бракує води. А коли вода нарешті є, верблюд може випити дуже багато й швидко: за даними Live Science — 113 літрів (30 галонів) лише за 13 хвилин. Ось чому верблюд так довго обходиться без пиття, а потім за один раз надолужує втрачене.</span><span class="r">У человека и почти всех млекопитающих красные кровяные тельца (эритроциты) круглые. А у верблюдов они овальные — и это одна из их главных «пустынных» тайн. Овальные клетки помогают крови течь по сосудам даже тогда, когда животному долго не хватает воды. А когда вода наконец есть, верблюд может выпить очень много и быстро: по данным Live Science — 113 литров (30 галлонов) всего за 13 минут. Вот почему верблюд так долго обходится без питья, а потом за один раз восполняет потерянное.</span><span class="e">In humans and almost all other mammals, red blood cells are round. In camels they are oval, and this is one of their great desert secrets. Oval cells help blood keep flowing through the vessels even when the animal has gone a long time without water. And when water is finally there, a camel can drink a lot, and fast: according to Live Science, 113 litres (30 gallons) in just 13 minutes. That is how a camel manages so long without drinking and then makes up for it all at once.</span><span class="pt">Nos seres humanos e em quase todos os outros mamíferos, os glóbulos vermelhos são redondos. Nos camelos são ovais, e este é um dos seus grandes segredos do deserto. As células ovais ajudam o sangue a continuar a circular nos vasos mesmo quando o animal passa muito tempo sem água. E quando finalmente há água, o camelo consegue beber muito e depressa: segundo a Live Science, 113 litros (30 galões) em apenas 13 minutos. É assim que o camelo aguenta tanto tempo sem beber e depois recupera tudo de uma só vez.</span></p><p><span class="u">У нашої Каліми в крові — такі самі овальні клітинки.</span><span class="r">У нашей Калимы в крови — такие же овальные клетки.</span><span class="e">Our Kalima has the same oval cells in her blood.</span><span class="pt">A nossa Kalima tem as mesmas células ovais no sangue.</span></p><p class="note"><span class="u">Джерело: </span><span class="r">Источник: </span><span class="e">Source: </span><span class="pt">Fonte: </span><a href="https://www.livescience.com/27503-camels.html">Live Science — Camels: Facts, Types &amp; Pictures</a></p></li>
 <li id="post-wild-bactrian"><h3><span class="u">Дикий двогорбий верблюд п'є воду, солонішу за морську</span><span class="r">Дикий двугорбый верблюд пьёт воду солонее морской</span><span class="e">The wild two-humped camel drinks water saltier than the sea</span><span class="pt">O camelo-bactriano selvagem bebe água mais salgada do que a do mar</span></h3><p><span class="u">У пустелі Гобі, на південному заході Монголії та північному заході Китаю, досі живуть справжні дикі двогорбі верблюди — хавтгай, як їх називають монголи. Генетики Ветеринарного університету Відня довели, що це окремий вид, Camelus ferus, а не здичавілі домашні верблюди. Дикі верблюди можуть пити воду, солонішу за морську, — домашні двогорбі так не вміють, і вчені досі не знають, як саме їхній організм справляється з сіллю. У дикій природі їх лишилося менше тисячі, і в Червоному списку МСОП вид має статус «під критичною загрозою зникнення».</span><span class="r">В пустыне Гоби, на юго-западе Монголии и северо-западе Китая, до сих пор живут настоящие дикие двугорбые верблюды — хавтгай, как их называют монголы. Генетики Ветеринарного университета Вены доказали, что это отдельный вид, Camelus ferus, а не одичавшие домашние верблюды. Дикие верблюды могут пить воду солонее морской — домашние двугорбые так не умеют, и учёные до сих пор не знают, как именно их организм справляется с солью. В дикой природе их осталось меньше тысячи, и в Красном списке МСОП вид имеет статус «на грани исчезновения».</span><span class="e">In the Gobi Desert, in south-western Mongolia and north-western China, truly wild two-humped camels still survive. Mongolians call them khavtgai. Geneticists at the University of Veterinary Medicine, Vienna, showed that they are a separate species, Camelus ferus, not domestic camels gone feral. Wild camels can drink water saltier than seawater. Domestic Bactrians cannot, and scientists still do not know exactly how the wild camel's body deals with the salt. Fewer than 1,000 remain in the wild, and the IUCN Red List classes the species as Critically Endangered.</span><span class="pt">No deserto de Gobi, no sudoeste da Mongólia e no noroeste da China, ainda vivem verdadeiros camelos-bactrianos selvagens, a que os mongóis chamam khavtgai. Geneticistas da Universidade de Medicina Veterinária de Viena demonstraram que são uma espécie à parte, Camelus ferus, e não camelos domésticos que voltaram ao estado selvagem. Os camelos selvagens conseguem beber água mais salgada do que a do mar. Os bactrianos domésticos não, e os cientistas ainda não sabem ao certo como o organismo destes animais lida com o sal. Restam menos de mil na natureza, e a Lista Vermelha da UICN classifica a espécie como «criticamente em perigo».</span></p><p><span class="u">Наша Каліма — домашня двогорба верблюдиця. А її дикі родичі в Гобі — одні з найрідкісніших великих звірів планети.</span><span class="r">Наша Калима — домашняя двугорбая верблюдица. А её дикие родственники в Гоби — одни из самых редких крупных зверей планеты.</span><span class="e">Our Kalima is a domestic Bactrian camel. Her wild relatives in the Gobi are among the rarest large animals on the planet.</span><span class="pt">A nossa Kalima é uma camela-bactriana doméstica. Os seus parentes selvagens do Gobi estão entre os grandes animais mais raros do planeta.</span></p><p class="note"><span class="u">Джерело: </span><span class="r">Источник: </span><span class="e">Source: </span><span class="pt">Fonte: </span><a href="https://www.zsl.org/what-we-do/projects/conservation-of-mongolias-wild-camels">ZSL — Zoological Society of London</a></p></li>
 <li id="post-guinness-kazakhstan"><h3><span class="u">Рекорд Гіннесса: парад верблюдів у Казахстані</span><span class="r">Рекорд Гиннесса: парад верблюдов в Казахстане</span><span class="e">A Guinness World Record: a camel parade in Kazakhstan</span><span class="pt">Recorde do Guinness: um desfile de camelos no Cazaquistão</span></h3><p><span class="u">11 жовтня 2025 року в селі Акши Алматинської області Казахстану встановили світовий рекорд Гіннесса — найбільший парад одногорбих верблюдів. Офіційно зараховано 252 верблюди (для рекорду потрібно було щонайменше 200): вони разом пройшли розмічену трасу завдовжки 1035,5 метра за 32 хвилини. Усі тварини належать одній родині — фермерам Сидику та Шарипі Даулетовим. У казахстанських ЗМІ писали про «караван з тисячі верблюдів», а в офіційному записі Гіннесса — 252.</span><span class="r">11 октября 2025 года в селе Акши Алматинской области Казахстана установили мировой рекорд Гиннесса — самый большой парад одногорбых верблюдов. Официально засчитано 252 верблюда (для рекорда нужно было не меньше 200): вместе они прошли размеченную трассу длиной 1035,5 метра за 32 минуты. Все животные принадлежат одной семье — фермерам Сыдыку и Шарипе Даулетовым. В казахстанских СМИ писали о «караване из тысячи верблюдов», а в официальной записи Гиннесса — 252.</span><span class="e">On 11 October 2025, in the village of Akshi in Kazakhstan's Almaty Region, a Guinness World Record was set for the largest parade of one-humped camels. The official count was 252 camels (the minimum was 200), and together they walked a marked course of 1,035.5 metres in 32 minutes. All of them belong to one family of farmers, Sydyk and Sharipa Davletov. Kazakh media spoke of a "caravan of a thousand camels"; the official Guinness record lists 252.</span><span class="pt">A 11 de outubro de 2025, na aldeia de Akshi, na região de Almaty, no Cazaquistão, foi batido o recorde do Guinness do maior desfile de camelos-dromedários. Foram contados oficialmente 252 camelos (o mínimo era 200), que percorreram juntos um percurso marcado de 1035,5 metros em 32 minutos. Todos pertencem a uma só família de criadores, Sydyk e Sharipa Davletov. A imprensa cazaque falou numa «caravana de mil camelos»; o registo oficial do Guinness indica 252.</span></p><p><span class="u">А наш караван поки що починається з однієї Каліми — але кожен караван починається з першого верблюда.</span><span class="r">А наш караван пока начинается с одной Калимы — но каждый караван начинается с первого верблюда.</span><span class="e">Our own caravan starts with just one camel, Kalima. But every caravan starts with its first camel.</span><span class="pt">A nossa caravana começa, por agora, só com a Kalima. Mas todas as caravanas começam pelo primeiro camelo.</span></p><p class="note"><span class="u">Джерело: </span><span class="r">Источник: </span><span class="e">Source: </span><span class="pt">Fonte: </span><a href="https://www.guinnessworldrecords.com/world-records/779889-largest-parade-of-one-humped-camels">Guinness World Records</a></p></li>
+<li id="post-main-facts"><h3><span class="u">Основні факти про верблюда</span><span class="r">Основные факты о верблюде</span><span class="e">Key facts about the camel</span><span class="pt">Factos principais sobre o camelo</span></h3><p><span class="u">Двогорбі верблюди родом зі степів і пустель Центральної Азії. Узимку в них відростає густа вовна, тож вони витримують і мороз понад 30 градусів, і літню спеку понад 40. У горбах у верблюда не вода, а жир: це запас енергії на голодні часи. Живе двогорбий верблюд приблизно до 40 років. Людям він дає молоко й вовну та возить вантажі.</span><span class="r">Двугорбые верблюды родом из степей и пустынь Центральной Азии. Зимой у них отрастает густая шерсть, поэтому они выдерживают и мороз больше 30 градусов, и летнюю жару больше 40. В горбах у верблюда не вода, а жир: это запас энергии на голодные времена. Живёт двугорбый верблюд примерно до 40 лет. Людям он даёт молоко и шерсть и возит грузы.</span><span class="e">Two-humped camels come from the steppes and deserts of Central Asia. They grow a thick winter coat, so they can withstand both frosts below −30°C and summer heat above 40°C. Their humps hold fat, not water: a store of energy for lean times. A two-humped camel lives to about 40 years. It gives people milk and wool and carries loads.</span><span class="pt">Os camelos de duas bossas vêm das estepes e dos desertos da Ásia Central. No inverno cresce-lhes uma pelagem espessa, por isso suportam tanto o frio abaixo de −30 °C como o calor de verão acima de 40 °C. As bossas guardam gordura, não água: uma reserva de energia para os tempos difíceis. Um camelo de duas bossas vive até cerca de 40 anos. Dá leite e lã às pessoas e transporta carga.</span></p><p class="note"><span class="u">Джерела: </span><span class="r">Источники: </span><span class="e">Sources: </span><span class="pt">Fontes: </span><a href="https://www.marwell.org.uk/?p=226474">Marwell Wildlife — Domestic Bactrian camel</a>, <a href="https://www.denverzoo.org/animals/bactrian-camel">Denver Zoo — Bactrian Camel</a></p></li>
 </ol>
 <h3 id="care" style="margin-top:48px"><span class="u">Як ми утримуємо Каліму</span><span class="r">Как мы содержим Калиму</span><span class="e">How we keep Kalima</span><span class="pt">Como cuidamos da Kalima</span></h3>
 <p><span class="u">Наш досвід показує: верблюд — одна з найневибагливіших тварин для українського клімату. Головне — не «берегти» його так, як корову.</span><span class="r">Наш опыт показывает: верблюд — одно из самых неприхотливых животных для украинского климата. Главное — не «беречь» его так, как корову.</span><span class="e">Our experience shows that a camel is one of the least demanding animals for Ukraine's climate. The key is not to "protect" it the way you would a cow.</span><span class="pt">A nossa experiência mostra que o camelo é um dos animais menos exigentes para o clima da Ucrânia. O essencial é não o «proteger» como se faz com uma vaca.</span></p>
@@ -447,7 +444,9 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p><span class="u">Каліма — справжня верблюдиця з Полісся. І вітер із пустелі, calima. І героїня казки. Усе це одна Каліма.</span><span class="r">Калима — настоящая верблюдица с Полесья. И ветер из пустыни, calima. И героиня сказки. Всё это одна Калима.</span><span class="e">Kalima is a real camel from Polissia. And a desert wind, the calima. And the heroine of a fairy tale. All of them are one Kalima.</span><span class="pt">A Kalima é uma camela verdadeira da Polésia. E um vento do deserto, a calima. E a heroína de um conto. Tudo isto é uma só Kalima.</span></p>
 <h3 id="limits" style="margin-top:40px"><span class="u">Чого тут немає</span><span class="r">Чего здесь нет</span><span class="e">What you won't find here</span><span class="pt">O que não vai encontrar aqui</span></h3>
 <p><span class="u">Тут немає війни, політики й релігії. Ми не беремо участі в конфліктах і не беремося їх розв'язувати. Ми не закликаємо вкладати гроші.</span><span class="r">Здесь нет войны, политики и религии. Мы не участвуем в конфликтах и не берёмся их решать. Мы не призываем вкладывать деньги.</span><span class="e">There is no war, politics or religion here. We do not take part in conflicts and do not set out to resolve them. We do not urge anyone to invest money.</span><span class="pt">Aqui não há guerra, política nem religião. Não participamos em conflitos nem nos propomos resolvê-los. Não apelamos a que se invista dinheiro.</span></p>
-<h3 id="tales" style="margin-top:56px"><span class="u">Казки про Каліму та її родину</span><span class="r">Сказки о Калиме и её семье</span><span class="e">Tales of Kalima and her family</span><span class="pt">Contos sobre a Kalima e a sua família</span></h3>
+<h3 id="tales" style="margin-top:56px"><span class="u">Казки</span><span class="r">Сказки</span><span class="e">Tales</span><span class="pt">Contos</span></h3>
+<div class="tale-switch" role="tablist"><a href="#tales-polissia" data-pane="tales-polissia" role="tab" aria-selected="true"><span class="u">Казки Полісся</span><span class="r">Сказки Полесья</span><span class="e">Tales of Polissia</span><span class="pt">Contos da Polésia</span></a><a href="#tales-sufi" data-pane="tales-sufi" role="tab" aria-selected="false"><span class="u">Суфійські казки</span><span class="r">Суфийские сказки</span><span class="e">Sufi Tales</span><span class="pt">Contos sufis</span></a></div>
+<div class="tale-pane on" id="tales-polissia" role="tabpanel">
 <p><span class="u">Тут живуть казки про верблюдицю Каліму, вівчарку Макса, ворона Лакі, хранителя Полісся Василіска та всіх, хто поруч із ними. Казки для дітей і дорослих — про дружбу, караванні шляхи і верблюжу пошту.</span><span class="r">Здесь живут сказки о верблюдице Калиме, овчарке Максе, вороне Лаки, хранителе Полесья Василиске и всех, кто рядом с ними. Сказки для детей и взрослых — о дружбе, караванных путях и верблюжьей почте.</span><span class="e">This is the home of tales about Kalima the camel, Max the shepherd dog, Lucky the raven, Vasylisk the guardian of Polissia and everyone around them. Stories for children and grown-ups about friendship, caravan routes and the camel post.</span><span class="pt">Aqui vivem os contos sobre a camela Kalima, o pastor-alemão Max, o corvo Lucky, Vasylisk, o guardião da Polésia, e todos os que os rodeiam. Contos para crianças e adultos, sobre a amizade, as rotas de caravanas e o correio de camelo.</span></p>
 <div class="tale-video"><iframe src="https://www.youtube-nocookie.com/embed/fRscYdAg88Q?cc_load_policy=1" title="Легкою ходою — казка на ніч українською" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 <p class="tale-video-cap"><span class="u">Мультфільм за казкою «Легкою ходою», 17 хвилин.</span><span class="r">Мультфильм по сказке «Лёгкою ходою», 17 минут, на украинском языке.</span><span class="e">Animated film of the tale “With a Light Step”, 17 minutes, in Ukrainian.</span><span class="pt">Filme de animação do conto «Com Passo Leve», 17 minutos, em ucraniano.</span> <a href="https://www.youtube.com/@kazky.polissia"><span class="u">Більше казок на каналі «Казки Полісся»</span><span class="r">Больше сказок на канале «Казки Полісся»</span><span class="e">More tales on the channel “Казки Полісся”</span><span class="pt">Mais contos no canal «Казки Полісся»</span></a></p>
@@ -1348,6 +1347,486 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <div class="dirs" id="tales-list">
 <div class="dir"><h3><span class="u">Наступна казка вже в дорозі</span><span class="r">Следующая сказка уже в пути</span><span class="e">The next tale is on its way</span><span class="pt">O próximo conto já vem a caminho</span></h3><p><span class="u">Нові казки з'являтимуться тут одна за одною. Заходьте частіше!</span><span class="r">Новые сказки будут появляться здесь одна за другой. Заходите почаще!</span><span class="e">New tales will appear here one by one. Come back soon!</span><span class="pt">Novos contos vão aparecer aqui, um após outro. Volte mais vezes!</span></p></div>
 </div>
+</div>
+<div class="tale-pane" id="tales-sufi" role="tabpanel">
+<details class="tale" id="tale-okean-lyubyt-ranok">
+<summary><h3><span class="u">Океан любить ранок</span><span class="r">Океан любит утро</span><span class="e">The Ocean Loves the Morning</span><span class="pt">O oceano gosta da manhã</span></h3><p><span class="u">Казка-дорога про Миролюба, Суфія і дядька з Чернівців</span><span class="r">Сказка-путь о Миролюбе, Суфии и дядьке с Черновцов</span><span class="e">A road tale of Myroliub, the Sufi and a man from Chernivtsi</span><span class="pt">Um conto-caminho sobre Myroliub, o Sufi e um homem de Chernivtsi</span></p><b class="more"><span class="u">Читати казку</span><span class="r">Читать сказку</span><span class="e">Read the tale</span><span class="pt">Ler o conto</span></b><b class="less"><span class="u">Згорнути</span><span class="r">Свернуть</span><span class="e">Close</span><span class="pt">Fechar</span></b></summary>
+<div class="txt">
+<div class="u" lang="uk">
+<h4>I. Кава холоне</h4>
+<p>На Поліссі задзвонив телефон.</p>
+<p>— Тату, — сказала донька з Іспанії, — а чого ти не приїжджаєш?</p>
+<p>— Так ніхто не запрошує.</p>
+<p>Телефон помовчав і задзвонив знову.</p>
+<p>— Тату, приїжджай на каву.</p>
+<p>Миролюб зібрався, поки закипав чайник. Каліма провела його до воріт і дихнула в потилицю, тепло, на дорогу. Ворон Лакі крикнув: «Лакушка!» Цього разу це означало: «Кава холоне!»</p>
+<p>— Далеко? — спитав Василіск.</p>
+<p>— В Азію.</p>
+<p>— Азія в іншому боці.</p>
+<p>— Я через Іспанію. Доньку заміж віддаю.</p>
+<p>Василіск подумав і кивнув. Для доброї дороги це був невеликий гак.</p>
+<h4>II. Два подарунки</h4>
+<p>А в цей час у Німеччині жив друг Миролюба. Він учив людей сидіти із заплющеними очима й бачити більше, ніж із розплющеними. Усі звали його Суфій.</p>
+<p>Суфій почув про весілля і заїхав по подарунок до Країни загального миру. На звичайній карті її не знайти. Там намальовано Голландію, містечко Влодроп, ліс і тишу. Але хто приїздив, той знає: країна є. Кордону вона не має, тому й документів не питають.</p>
+<p>Звідти він привіз два набори цілющих олій. У кожній пляшечці жив свій сад.</p>
+<p>— Чому два? — спитав Миролюб, коли вони обнялися в Іспанії. — Наречена одна.</p>
+<p>— А доньок у тебе дві, — сказав Суфій.</p>
+<p>Доньки відкрили пляшечки, і на весіллі запахло одразу всіма садами. Гості потім сперечалися, які там росли квіти. Кожен називав ті, що цвіли в його дитинстві.</p>
+<p>Каву Миролюб теж випив. По неї ж і їхав.</p>
+<p>А вранці після весілля дорога лежала біля порога й дивилася на захід.</p>
+<p>— Азія в іншому боці, — нагадав Суфій.</p>
+<p>— Вона зачекає, — сказав Миролюб. — Поїхали до Португалії.</p>
+<h4>III. Дядько біля вікна</h4>
+<p>На заправці до них підійшов дядько. Він був із Чернівців і добряче напідпитку. Слова в нього виходили погуляти по одному й дорогу назад знаходили не одразу.</p>
+<p>Зате радів він за трьох.</p>
+<p>— Наші! — кричав він. — Хлопці! Наші!</p>
+<p>Він показав, де набрати води. Потім показав ще раз, бо йому сподобалося. Пояснив про дороги, про погоду, про життя і знову про воду. Друзі вже сиділи в машині, а він усе стояв біля вікна й не міг наговоритися. Видно, давно йому не траплявся ніхто, кому можна сказати «хлопці».</p>
+<p>Миролюб не квапив його. Дорога не тікала.</p>
+<p>І раптом дядько замовк.</p>
+<p>Випростався. Став на голову вищим. Вітер на заправці стих, і навіть колонка перестала рахувати літри. А голос, який пролунав, був низький, ясний і спокійний, як дзвін у гарну погоду:</p>
+<p>— Хлопці, я бачу, що ви не тікаєте. Ви їдете щось будувати.</p>
+<p>Колонка клацнула. Дядько хитнувся, кліпнув і знову став собою.</p>
+<p>— Так от, про воду, — сказав він.</p>
+<p>Миролюб подивився на Суфія. Суфій подивився на Миролюба.</p>
+<p>— Ти чув?</p>
+<p>— Чув.</p>
+<p>— А хто це був?</p>
+<p>— Дядько, — сказав Суфій. — Просто на хвилину весь.</p>
+<p>Більше вони про це не говорили. Але далі машина йшла м'якше, наче і їй сказали, куди вона їде.</p>
+<h4>IV. П'ять дзвінків</h4>
+<p>Рано-вранці задзвонив телефон. Миролюб спав. Телефон подзвонив ще. Миролюб спав і усміхався. Так повторилося п'ять разів.</p>
+<p>Деякі листи не кладуть під двері. Їх вручають особисто.</p>
+<p>Прокинувшись, Миролюб передзвонив.</p>
+<p>— Хлопці! — зрадів дядько. — Ви їдете в Португалію? Заїдьте у Фатіму!</p>
+<p>— А що це?</p>
+<p>У слухавці стало тихо. Дядько, схоже, сів.</p>
+<p>— Не знаєте, що таке Фатіма? Це ж як Ватикан! Там Матір Божа всіх покровом укриває.</p>
+<p>— Заїдемо, — сказав Миролюб.</p>
+<p>— А потім у Назаре. І слухайте сюди. Після обіду в океан не ходіть. Океан цього не любить. Тільки зранку!</p>
+<p>— Чому?</p>
+<p>— Та хто ж його знає, — сказав дядько. — Він не пояснює.</p>
+<p>Більше вони його не зустрічали. Миролюб усе життя розносив вісті іншим. А тут вість принесли йому, і листоноша був із Чернівців.</p>
+<h4>V. Імена</h4>
+<p>Португалія починалася знизу, з теплого краю. Там, біля самої води, лежало маленьке містечко Монте-Горду. Океан тут був лагідний і нікуди не поспішав, як кіт на підвіконні.</p>
+<p>Друзі сіли на пісок і замовкли. Робити було нічого, і це було дуже добре.</p>
+<p>Кажуть, кожна земля має свої імена для тих, хто приходить із миром. Їх не видають на кордоні й не пишуть у паспорт. Вони лежать на березі, як мушлі, і чекають на свою людину.</p>
+<p>Миролюб мав із собою ще одне ім'я, зоряне: Налу. Так записали зорі, коли він народився. Він нахилився до води й тихо сказав:</p>
+<p>— Я Налу. А як мене звуть у вас?</p>
+<p>Хвиля взяла ім'я, понесла, показала океанові й принесла назад.</p>
+<p>Хвиля прошелестіла по піску. Миролюб прислухався.</p>
+<p>— Лусіану, — сказав він раптом.</p>
+<p>— Хто це? — спитав Суфій.</p>
+<p>— Здається, я.</p>
+<p>Він приміряв ім'я, як приміряють сорочку. Ніде не тиснуло. У ньому було світло. І ще в ньому лишалося трохи місця, ніби ім'я прийшло не цілком і друга половина чекає далі на дорозі. Він ще не знав, що ця половина давно їде з ним. Удома її звали Миролюбом.</p>
+<p>Суфій посидів ще трохи. Він ніколи не квапив того, що йде саме. Потім підняв із піску мушлю, приклав до вуха й усміхнувся.</p>
+<p>— А я Руй.</p>
+<p>— Так коротко?</p>
+<p>— Решту я помовчу, — сказав Суфій.</p>
+<p>З містечка вони виїхали вчотирьох: Миролюб, Суфій, Лусіану й Руй. Місця в машині вистачило всім.</p>
+<h4>VI. Місто вогнів</h4>
+<p>Вони думали, що їдуть подивитися на храм. Зайдуть, постоять у тиші й поїдуть далі.</p>
+<p>А у Фатімі був увесь світ.</p>
+<p>Люди йшли звідусіль: із посохами, з дітьми, з прапорами країн, до яких і Скороходові бігти пів дня. Тисячі, десятки тисяч, а далі Миролюб збився. Ніхто не домовлявся з ним про день. Він просто проспав п'ять дзвінків, випив чаю і приїхав вчасно.</p>
+<p>— Що тут було? — спитав він у бабусі зі свічкою.</p>
+<p>Вона говорила по-своєму, він розумів по-своєму, і все зійшлося.</p>
+<p>Колись на цьому полі троє дітей пасли овець. І прийшла до них Пані, світліша за сонце. Могла прийти до королів, у них і крісла зручніші. А прийшла до пастушків. І просила про просте: моліться про мир.</p>
+<p>— Про мир, — повторив Миролюб.</p>
+<p>— А як звали старшу дівчинку? — спитав Суфій.</p>
+<p>— Лусія, — сказала бабуся.</p>
+<p>Суфій подивився на Лусіану. Лусія і Лусіану. Два імені з одного світла, тільки між ними сто років і одне поле.</p>
+<p>— Я його не вибирав, — сказав Миролюб. — Воно саме прийшло.</p>
+<p>— От і до неї саме прийшло, — відповів Суфій.</p>
+<p>Вузлик із поліською землею в нього на грудях став теплим.</p>
+<p>Стемніло. Бабуся нахилила свою свічку й запалила свічку Миролюба. Він запалив свічку Суфія. Суфій — ще чиюсь. Вогонь переходив із рук у руки, і ні в кого його не меншало. Скоро поле світилося до самого краю, ніби небо прилягло відпочити.</p>
+<p>Люди співали всіма мовами одразу. Виходила одна пісня.</p>
+<p>Миролюб уперше в житті стояв серед такої безлічі людей. І на душі в нього стало радісно, просто так, без причини, як буває в дитинстві.</p>
+<p>А потім він відчув турботу. Тиху, материнську. Ніби хтось обійшов усе поле, поправив на кожному ковдру й нікого не пропустив. І його теж.</p>
+<p>— Покров, — згадав він дядькове слово.</p>
+<p>І тоді Божа Матір благословила їх у путь. Уголос не пролунало ні слова. Просто вогник свічки випростався, на серці стало легко, і дорога попереду посвітлішала, хоча була ніч.</p>
+<p>— Ти відчув? — пошепки спитав Миролюб.</p>
+<p>— Так, — сказав Суфій. — Тепер можна їхати.</p>
+<p>— Ось що будують, — тихо сказав Миролюб.</p>
+<p>Суфій заплющив очі, щоб краще бачити.</p>
+<h4>VII. Ранок</h4>
+<p>На світанку вони ще постояли на полі. Воно було тихе й пахло воском. А потім поїхали до океану.</p>
+<p>До Назаре дісталися по обіді. Океан лежав під маяком величезний, синій і перевертався уві сні.</p>
+<p>— Ходімо до води? — спитав Суфій.</p>
+<p>— Після обіду не можна, — сказав Миролюб. — Дядько не велів.</p>
+<p>Вони сіли біля маяка й нікуди не пішли. Це був гарний вечір. Сонце саме спустилося до води, йому, мабуть, можна.</p>
+<p>А вранці океан уже чекав. Він підкотив до ніг Миролюба маленьку хвилю, як кладуть на стіл чистий аркуш.</p>
+<p>— Доброго ранку, — сказав Миролюб.</p>
+<p>І вони зайшли в океан, просто під маяком. Вода була холодна й весела. Суфій охнув на весь берег, і чайки шанобливо замовкли. А Миролюб стояв по груди у хвилях і сміявся. Океан гойдав його легко, як гойдають своїх.</p>
+<p>— Правду казав дядько, — мовив Суфій, коли зміг говорити. — Зранку він добрий.</p>
+<p>Вони вийшли на берег, мокрі й нові.</p>
+<p>Хвиля провела їх і відійшла. На піску лишилося коло з дрібних камінців. Рівне, як для вогнища.</p>
+<p>Миролюб дістав із кишені недогарок свічки з Фатіми й поставив посередині.</p>
+<p>— Ну от, — сказав Суфій. — А казав, в Азію.</p>
+<p>— Так я в Азію, — відповів Миролюб. — Просто спершу треба подивитися, куди потім приведу караван.</p>
+<p>Удалині берегом бігли діти. Найменша дівчинка відстала, зупинилася і довго дивилася на Миролюба, ніби згадувала, як його звуть. Потім махнула йому рукою й побігла доганяти своїх.</p>
+<p>— Знайома? — спитав Суфій.</p>
+<p>— Ще ні, — усміхнувся Миролюб.</p>
+<p>А на далекій заправці дядько з Чернівців раптом зупинився посеред слова, випростався й подивився на захід.</p>
+<p>— Доїхали, — сказав він низьким, ясним голосом.</p>
+<p>І пішов показувати комусь, де набрати води.</p>
+<p><i>Двоє</i></p>
+</div>
+<div class="r" lang="ru">
+<h4>I. Кофе остывает</h4>
+<p>На Полесье зазвонил телефон.</p>
+<p>— Папа, — сказала дочка из Испании, — а что ты не приезжаешь?</p>
+<p>— Так никто не приглашает.</p>
+<p>Телефон помолчал и зазвонил снова.</p>
+<p>— Папа, приезжай на кофе.</p>
+<p>Миролюб собрался, пока закипал чайник. Калима проводила его до ворот и дохнула в затылок, тепло, на дорогу. Ворон Лаки крикнул: «Лакушка!» На этот раз это значило: «Кофе остывает!»</p>
+<p>— Далеко? — спросил Василиск.</p>
+<p>— В Азию.</p>
+<p>— Азия в другой стороне.</p>
+<p>— Я через Испанию. Дочку замуж отдаю.</p>
+<p>Василиск подумал и кивнул. Для хорошей дороги это был небольшой крюк.</p>
+<h4>II. Два подарка</h4>
+<p>А в это время в Германии жил друг Миролюба. Он учил людей сидеть с закрытыми глазами и видеть больше, чем с открытыми. Все звали его Суфий.</p>
+<p>Суфий услышал про свадьбу и заехал за подарком в Страну всеобщего мира. На обычной карте её не найти. Там нарисована Голландия, городок Влодроп, лес и тишина. Но кто приезжал, тот знает: страна есть. Границы у неё нет, поэтому и документов не спрашивают.</p>
+<p>Оттуда он привёз два набора целебных масел. В каждом пузырьке жил свой сад.</p>
+<p>— Почему два? — спросил Миролюб, когда они обнялись в Испании. — Невеста одна.</p>
+<p>— А дочерей у тебя две, — сказал Суфий.</p>
+<p>Дочки открыли пузырьки, и на свадьбе запахло сразу всеми садами. Гости потом спорили, какие там росли цветы. Каждый называл те, что цвели у него в детстве.</p>
+<p>Кофе Миролюб тоже выпил. За ним ведь и ехал.</p>
+<p>А утром после свадьбы дорога лежала у порога и смотрела на запад.</p>
+<p>— Азия в другой стороне, — напомнил Суфий.</p>
+<p>— Она подождёт, — сказал Миролюб. — Поехали в Португалию.</p>
+<h4>III. Дядька у окна</h4>
+<p>На заправке к ним подошёл дядька. Он был с Черновцов и сильно навеселе. Слова у него выходили погулять по одному и дорогу назад находили не сразу.</p>
+<p>Зато радовался он за троих.</p>
+<p>— Наши! — кричал он. — Хлопці! Наші!</p>
+<p>Он показал, где набрать воды. Потом показал ещё раз, потому что ему понравилось. Объяснил про дороги, про погоду, про жизнь и снова про воду. Друзья уже сидели в машине, а он всё стоял у окна и не мог наговориться. Видно, давно ему не попадался никто, кому можно сказать «хлопці».</p>
+<p>Миролюб не торопил его. Дорога не убегала.</p>
+<p>И вдруг дядька замолчал.</p>
+<p>Выпрямился. Стал на голову выше. Ветер на заправке стих, и даже колонка перестала считать литры. А голос, который раздался, был низкий, ясный и спокойный, как колокол в хорошую погоду:</p>
+<p>— Хлопці, я бачу, що ви не тікаєте. Ви їдете щось будувати.</p>
+<p>Колонка щёлкнула. Дядька качнулся, моргнул и снова стал собой.</p>
+<p>— Так вот, про воду, — сказал он.</p>
+<p>Миролюб посмотрел на Суфия. Суфий посмотрел на Миролюба.</p>
+<p>— Ты слышал?</p>
+<p>— Слышал.</p>
+<p>— А кто это был?</p>
+<p>— Дядька, — сказал Суфий. — Просто на минуту весь.</p>
+<p>Больше они об этом не говорили. Но дальше машина шла мягче, словно и ей сказали, куда она едет.</p>
+<h4>IV. Пять звонков</h4>
+<p>Рано утром зазвонил телефон. Миролюб спал. Телефон позвонил ещё. Миролюб спал и улыбался. Так повторилось пять раз.</p>
+<p>Некоторые письма не кладут под дверь. Их вручают лично.</p>
+<p>Проснувшись, Миролюб перезвонил.</p>
+<p>— Хлопці! — обрадовался дядька. — Ви їдете в Португалію? Заїдьте у Фатіму!</p>
+<p>— А что это?</p>
+<p>В трубке стало тихо. Дядька, похоже, сел.</p>
+<p>— Не знаете, что такое Фатима? Это же как Ватикан! Там Матерь Божья всех покровом укрывает.</p>
+<p>— Заедем, — сказал Миролюб.</p>
+<p>— А потом в Назаре. И слушайте сюда. После обеда в океан не ходите. Океан этого не любит. Только с утра!</p>
+<p>— Почему?</p>
+<p>— Та хто ж його знає, — сказал дядька. — Он не объясняет.</p>
+<p>Больше они его не встречали. Миролюб всю жизнь разносил вести другим. А тут весть принесли ему, и почтальон был с Черновцов.</p>
+<h4>V. Имена</h4>
+<p>Португалия начиналась снизу, с тёплого края. Там, у самой воды, лежал маленький городок Монте-Горду. Океан здесь был ласковый и никуда не спешил, как кот на подоконнике.</p>
+<p>Друзья сели на песок и замолчали. Делать было нечего, и это было очень хорошо.</p>
+<p>Говорят, у каждой земли есть свои имена для тех, кто приходит с миром. Их не выдают на границе и не пишут в паспорт. Они лежат на берегу, как ракушки, и ждут своего человека.</p>
+<p>У Миролюба было с собой ещё одно имя, звёздное: Налу. Так записали звёзды, когда он родился. Он наклонился к воде и тихо сказал:</p>
+<p>— Я Налу. А как меня зовут у вас?</p>
+<p>Волна взяла имя, унесла, показала океану и принесла обратно.</p>
+<p>Волна прошелестела по песку. Миролюб прислушался.</p>
+<p>— Лусиану, — сказал он вдруг.</p>
+<p>— Кто это? — спросил Суфий.</p>
+<p>— Кажется, я.</p>
+<p>Он примерил имя, как примеряют рубашку. Нигде не жало. В нём был свет. И ещё в нём оставалось немного места, будто имя пришло не целиком и вторая половина ждёт дальше по дороге. Он ещё не знал, что эта половина давно едет с ним. Дома её звали Миролюбом.</p>
+<p>Суфий посидел ещё немного. Он никогда не торопил то, что идёт само. Потом поднял с песка ракушку, приложил к уху и улыбнулся.</p>
+<p>— А я Руи.</p>
+<p>— Так коротко?</p>
+<p>— Остальное я помолчу, — сказал Суфий.</p>
+<p>Из городка они выехали вчетвером: Миролюб, Суфий, Лусиану и Руи. Места в машине хватило всем.</p>
+<h4>VI. Город огней</h4>
+<p>Они думали, что едут посмотреть на храм. Зайдут, постоят в тишине и поедут дальше.</p>
+<p>А в Фатиме был весь мир.</p>
+<p>Люди шли со всех сторон: с посохами, с детьми, с флагами стран, до которых и Скороходу бежать полдня. Тысячи, десятки тысяч, а дальше Миролюб сбился. Никто не сговаривался с ним о дне. Он просто проспал пять звонков, выпил чаю и приехал вовремя.</p>
+<p>— Что здесь было? — спросил он у старушки со свечой.</p>
+<p>Она говорила по-своему, он понимал по-своему, и всё сошлось.</p>
+<p>Когда-то на этом поле трое детей пасли овец. И пришла к ним Госпожа, светлее солнца. Могла прийти к королям, у них и кресла удобнее. А пришла к пастушкам. И просила о простом: молитесь о мире.</p>
+<p>— О мире, — повторил Миролюб.</p>
+<p>— А как звали старшую девочку? — спросил Суфий.</p>
+<p>— Лусия, — сказала старушка.</p>
+<p>Суфий посмотрел на Лусиану. Лусия и Лусиану. Два имени из одного света, только между ними сто лет и одно поле.</p>
+<p>— Я его не выбирал, — сказал Миролюб. — Оно само пришло.</p>
+<p>— Вот и к ней само пришло, — ответил Суфий.</p>
+<p>Узелок с полесской землёй у него на груди стал тёплым.</p>
+<p>Стемнело. Старушка наклонила свою свечу и зажгла свечу Миролюба. Он зажёг свечу Суфия. Суфий — чью-то ещё. Огонь переходил из рук в руки, и ни у кого его не становилось меньше. Скоро поле светилось до самого края, будто небо прилегло отдохнуть.</p>
+<p>Люди пели на всех языках сразу. Получалась одна песня.</p>
+<p>Миролюб впервые в жизни стоял среди такого множества людей. И в душе у него стало радостно, просто так, без причины, как бывает в детстве.</p>
+<p>А потом он почувствовал заботу. Тихую, материнскую. Будто кто-то обошёл всё поле, поправил на каждом одеяло и никого не пропустил. И его тоже.</p>
+<p>— Покров, — вспомнил он дядькино слово.</p>
+<p>И тогда Божья Матерь благословила их в путь. Вслух не прозвучало ни слова. Просто огонёк свечи выпрямился, на сердце стало легко, и дорога впереди посветлела, хотя была ночь.</p>
+<p>— Ты почувствовал? — шёпотом спросил Миролюб.</p>
+<p>— Да, — сказал Суфий. — Теперь можно ехать.</p>
+<p>— Вот что строят, — тихо сказал Миролюб.</p>
+<p>Суфий закрыл глаза, чтобы лучше видеть.</p>
+<h4>VII. Утро</h4>
+<p>На рассвете они ещё постояли на поле. Оно было тихое и пахло воском. А потом поехали к океану.</p>
+<p>В Назаре добрались после обеда. Океан лежал под маяком огромный, синий и ворочался во сне.</p>
+<p>— Пойдём к воде? — спросил Суфий.</p>
+<p>— После обеда нельзя, — сказал Миролюб. — Дядька не велел.</p>
+<p>Они сели у маяка и никуда не пошли. Это был хороший вечер. Солнце само спустилось к воде, ему, видимо, можно.</p>
+<p>А утром океан уже ждал. Он подкатил к ногам Миролюба маленькую волну, как кладут на стол чистый лист.</p>
+<p>— Доброе утро, — сказал Миролюб.</p>
+<p>И они вошли в океан, прямо под маяком. Вода была холодная и весёлая. Суфий ахнул на весь берег, и чайки уважительно замолчали. А Миролюб стоял по грудь в волнах и смеялся. Океан качал его легко, как качают своих.</p>
+<p>— Прав был дядька, — сказал Суфий, когда смог говорить. — С утра он добрый.</p>
+<p>Они вышли на берег, мокрые и новые.</p>
+<p>Волна проводила их и отошла. На песке остался круг из мелких камешков. Ровный, как для очага.</p>
+<p>Миролюб достал из кармана огарок свечи из Фатимы и поставил в середину.</p>
+<p>— Ну вот, — сказал Суфий. — А говорил, в Азию.</p>
+<p>— Так я в Азию, — ответил Миролюб. — Просто сначала надо посмотреть, куда потом приведу караван.</p>
+<p>Вдалеке по берегу бежали дети. Самая маленькая девочка отстала, остановилась и долго смотрела на Миролюба, будто вспоминала, как его зовут. Потом махнула ему рукой и побежала догонять своих.</p>
+<p>— Знакомая? — спросил Суфий.</p>
+<p>— Ещё нет, — улыбнулся Миролюб.</p>
+<p>А на далёкой заправке дядька с Черновцов вдруг остановился посреди слова, выпрямился и посмотрел на запад.</p>
+<p>— Доїхали, — сказал он низким, ясным голосом.</p>
+<p>И пошёл показывать кому-то, где набрать воды.</p>
+<p><i>Двое</i></p>
+</div>
+<div class="e" lang="en">
+<h4>I. The Coffee Is Getting Cold</h4>
+<p>In Polissia, a telephone rang.</p>
+<p>“Papa,” said his daughter from Spain, “why don't you ever come?”</p>
+<p>“Well, nobody invites me.”</p>
+<p>The telephone was silent for a moment, then rang again.</p>
+<p>“Papa, come over for coffee.”</p>
+<p>Myroliub was packed before the kettle boiled. Kalima walked him to the gate and breathed on the back of his neck, warmly, for the road. Lucky the raven cried: “Lakushka!” This time it meant: “The coffee is getting cold!”</p>
+<p>“Going far?” asked Vasylisk.</p>
+<p>“To Asia.”</p>
+<p>“Asia is the other way.”</p>
+<p>“I'm going by way of Spain. I'm giving my daughter away in marriage.”</p>
+<p>Vasylisk thought about it and nodded. For a good road, it was only a small detour.</p>
+<h4>II. Two Gifts</h4>
+<p>At that time a friend of Myroliub's was living in Germany. He taught people to sit with their eyes closed and see more than they did with them open. Everyone called him the Sufi.</p>
+<p>The Sufi heard about the wedding and stopped to pick up a gift in the Country of World Peace. You won't find it on an ordinary map. The map shows Holland, the little town of Vlodrop, a forest and silence. But anyone who has been there knows: the country exists. It has no border, so nobody asks for your papers.</p>
+<p>From there he brought two sets of healing oils. In every little bottle lived a garden of its own.</p>
+<p>“Why two?” asked Myroliub, when they hugged in Spain. “There's only one bride.”</p>
+<p>“But you have two daughters,” said the Sufi.</p>
+<p>The daughters opened the bottles, and the wedding smelled of all the gardens at once. Afterwards the guests argued about which flowers had been growing there. Each named the ones that had bloomed in their own childhood.</p>
+<p>Myroliub drank his coffee, too. That was what he had come for, after all.</p>
+<p>And on the morning after the wedding the road lay at the doorstep, looking west.</p>
+<p>“Asia is the other way,” the Sufi reminded him.</p>
+<p>“It can wait,” said Myroliub. “Let's go to Portugal.”</p>
+<h4>III. The Man at the Window</h4>
+<p>At a petrol station a man came up to them. He was from Chernivtsi, and very merry with drink. His words went out for a walk one at a time and took a while to find their way back.</p>
+<p>But he was happy enough for three.</p>
+<p>“Our people!” he shouted. “Lads! Our own people!”</p>
+<p>He showed them where to get water. Then he showed them again, because he had enjoyed it. He explained about the roads, about the weather, about life, and about the water once more. The friends were already sitting in the car, and still he stood at the window and couldn't talk his fill. It must have been a long time since he had met anyone he could call “lads”.</p>
+<p>Myroliub didn't hurry him. The road wasn't running away.</p>
+<p>And suddenly the man fell silent.</p>
+<p>He straightened up. He grew a head taller. The wind at the petrol station dropped, and even the pump stopped counting litres. And the voice that spoke was low, clear and calm, like a bell in fine weather:</p>
+<p>“Lads, I can see you are not running away. You are going to build something.”</p>
+<p>The pump clicked. The man swayed, blinked and was himself again.</p>
+<p>“So, about that water,” he said.</p>
+<p>Myroliub looked at the Sufi. The Sufi looked at Myroliub.</p>
+<p>“Did you hear that?”</p>
+<p>“I heard.”</p>
+<p>“Who was it?”</p>
+<p>“The man,” said the Sufi. “Just, for a minute, all of him.”</p>
+<p>They didn't speak of it again. But from there on the car ran more smoothly, as if it, too, had been told where it was going.</p>
+<h4>IV. Five Calls</h4>
+<p>Early in the morning the telephone rang. Myroliub slept. The telephone rang again. Myroliub slept and smiled. It happened five times.</p>
+<p>Some letters are not slipped under the door. They are delivered in person.</p>
+<p>When he woke up, Myroliub called back.</p>
+<p>“Lads!” cried the man, delighted. “Are you going to Portugal? Stop in Fátima!”</p>
+<p>“What's that?”</p>
+<p>The line went quiet. It sounded as if the man had sat down.</p>
+<p>“You don't know what Fátima is? Why, it's like the Vatican! The Mother of God shelters everyone there under her veil.”</p>
+<p>“We'll stop there,” said Myroliub.</p>
+<p>“And then Nazaré. And listen to me. Don't go into the ocean after lunch. The ocean doesn't like it. Only in the morning!”</p>
+<p>“Why?”</p>
+<p>“Who knows,” said the man. “It doesn't explain.”</p>
+<p>They never met him again. All his life Myroliub had carried messages to others. Now a message had been brought to him, and the postman was from Chernivtsi.</p>
+<h4>V. Names</h4>
+<p>Portugal began at the bottom, at its warm edge. There, right by the water, lay the little town of Monte Gordo. The ocean here was gentle and in no hurry at all, like a cat on a windowsill.</p>
+<p>The friends sat down on the sand and fell silent. There was nothing to do, and that was very good.</p>
+<p>They say every land has its own names for those who come in peace. They are not handed out at the border or written in a passport. They lie on the shore like seashells and wait for their person.</p>
+<p>Myroliub had one more name with him, a name from the stars: Nalu. That was what the stars wrote down when he was born. He bent down to the water and said softly:</p>
+<p>“I am Nalu. And what am I called here?”</p>
+<p>The wave took the name, carried it off, showed it to the ocean and brought it back.</p>
+<p>The wave rustled over the sand. Myroliub listened.</p>
+<p>“Luciano,” he said suddenly.</p>
+<p>“Who's that?” asked the Sufi.</p>
+<p>“Me, I think.”</p>
+<p>He tried the name on, the way you try on a shirt. It didn't pinch anywhere. There was light in it. And there was still a little room left, as if the name hadn't come whole and its other half was waiting further down the road. He didn't yet know that this half had long been travelling with him. At home it was called Myroliub, the one who loves peace.</p>
+<p>The Sufi sat a little longer. He never hurried anything that was coming by itself. Then he picked up a seashell from the sand, put it to his ear and smiled.</p>
+<p>“And I'm Rui.”</p>
+<p>“That short?”</p>
+<p>“The rest I'll keep silent,” said the Sufi.</p>
+<p>Four of them drove out of the little town: Myroliub, the Sufi, Luciano and Rui. There was room in the car for everyone.</p>
+<h4>VI. The City of Lights</h4>
+<p>They thought they were going to look at a church. They would step in, stand in the silence and drive on.</p>
+<p>But in Fátima there was the whole world.</p>
+<p>People came from every side: with staffs, with children, with the flags of countries that even the Swift Walker would need half a day to reach. Thousands, tens of thousands, and after that Myroliub lost count. Nobody had arranged the day with him. He had simply slept through five calls, drunk some tea and arrived on time.</p>
+<p>“What happened here?” he asked an old woman with a candle.</p>
+<p>She spoke in her way, he understood in his, and it all came together.</p>
+<p>Once, in this field, three children were herding sheep. And a Lady came to them, brighter than the sun. She could have gone to kings; their chairs are more comfortable. But she came to little shepherds. And she asked for something simple: pray for peace.</p>
+<p>“For peace,” repeated Myroliub.</p>
+<p>“And what was the eldest girl called?” asked the Sufi.</p>
+<p>“Lúcia,” said the old woman.</p>
+<p>The Sufi looked at Luciano. Lúcia and Luciano. Two names made of the same light, with only a hundred years and one field between them.</p>
+<p>“I didn't choose it,” said Myroliub. “It came by itself.”</p>
+<p>“It came to her by itself, too,” answered the Sufi.</p>
+<p>The bundle of Polissian earth on his chest grew warm.</p>
+<p>Darkness fell. The old woman tilted her candle and lit Myroliub's. He lit the Sufi's. The Sufi lit someone else's. The flame passed from hand to hand, and nobody had any less of it. Soon the field was glowing to its very edge, as if the sky had lain down to rest.</p>
+<p>People were singing in every language at once. It came out as one song.</p>
+<p>Never in his life had Myroliub stood among so many people. And his heart filled with joy, just like that, for no reason, the way it does in childhood.</p>
+<p>And then he felt someone's care. Quiet, motherly. As if somebody had walked round the whole field, straightened the blanket on each person and missed no one. Him included.</p>
+<p>“Her veil,” he thought, remembering the man's word.</p>
+<p>And then the Mother of God blessed them for the road. Not a word was spoken aloud. The candle flame simply stood up straight, their hearts grew light, and the road ahead brightened, though it was night.</p>
+<p>“Did you feel it?” whispered Myroliub.</p>
+<p>“Yes,” said the Sufi. “Now we can go.”</p>
+<p>“So this is what people build,” said Myroliub quietly.</p>
+<p>The Sufi closed his eyes, to see better.</p>
+<h4>VII. Morning</h4>
+<p>At dawn they stood in the field a little longer. It was quiet and smelled of wax. Then they drove to the ocean.</p>
+<p>They reached Nazaré after lunch. The ocean lay beneath the lighthouse, enormous and blue, turning over in its sleep.</p>
+<p>“Shall we go down to the water?” asked the Sufi.</p>
+<p>“Not after lunch,” said Myroliub. “The man told us not to.”</p>
+<p>They sat down by the lighthouse and went nowhere. It was a good evening. The sun went down to the water all by itself; apparently it's allowed.</p>
+<p>And in the morning the ocean was already waiting. It rolled a small wave up to Myroliub's feet, the way you lay a clean sheet of paper on a table.</p>
+<p>“Good morning,” said Myroliub.</p>
+<p>And they walked into the ocean, right below the lighthouse. The water was cold and merry. The Sufi gasped so loudly that the whole beach heard, and the seagulls fell respectfully silent. And Myroliub stood chest-deep in the waves and laughed. The ocean rocked him lightly, the way you rock your own.</p>
+<p>“The man was right,” said the Sufi, when he could speak. “It's kind in the morning.”</p>
+<p>They came out onto the shore, wet and new.</p>
+<p>The wave saw them off and drew back. On the sand it left a ring of small pebbles. Even and round, as if for a hearth.</p>
+<p>Myroliub took the stub of the candle from Fátima out of his pocket and set it in the middle.</p>
+<p>“Well, well,” said the Sufi. “And you said you were going to Asia.”</p>
+<p>“I am going to Asia,” answered Myroliub. “I just need to see first where I'll be bringing the caravan.”</p>
+<p>Far off along the shore children were running. The smallest girl fell behind, stopped and looked at Myroliub for a long time, as if trying to remember his name. Then she waved to him and ran to catch up with the others.</p>
+<p>“Someone you know?” asked the Sufi.</p>
+<p>“Not yet,” smiled Myroliub.</p>
+<p>And at a faraway petrol station the man from Chernivtsi suddenly stopped in the middle of a word, straightened up and looked west.</p>
+<p>“They've arrived,” he said in a low, clear voice.</p>
+<p>And he went off to show someone where to get water.</p>
+<p><i>The two of us</i></p>
+</div>
+<div class="pt" lang="pt">
+<h4>I. O café está a arrefecer</h4>
+<p>Na Polésia tocou o telefone.</p>
+<p>— Papá — disse a filha, de Espanha —, porque é que não vens?</p>
+<p>— Ora, ninguém me convida.</p>
+<p>O telefone ficou calado um momento e tocou outra vez.</p>
+<p>— Papá, vem tomar um café.</p>
+<p>Myroliub preparou-se enquanto a chaleira aquecia. Kalima acompanhou-o ao portão e soprou-lhe na nuca, um sopro quente, para o caminho. O corvo Lucky gritou: «Lakushka!» Desta vez queria dizer: «O café está a arrefecer!»</p>
+<p>— Vais longe? — perguntou Vasylisk.</p>
+<p>— À Ásia.</p>
+<p>— A Ásia é para o outro lado.</p>
+<p>— Vou por Espanha. Vou casar a minha filha.</p>
+<p>Vasylisk pensou e acenou com a cabeça. Para uma boa estrada, era um pequeno desvio.</p>
+<h4>II. Dois presentes</h4>
+<p>Por essa altura, vivia na Alemanha um amigo de Myroliub. Ensinava as pessoas a sentar-se de olhos fechados e a ver mais do que com eles abertos. Todos lhe chamavam o Sufi.</p>
+<p>O Sufi soube do casamento e foi buscar um presente ao País da Paz Mundial. Num mapa normal não se encontra. Lá estão desenhados a Holanda, a terrinha de Vlodrop, uma floresta e o silêncio. Mas quem lá esteve sabe: o país existe. Não tem fronteira, e por isso ninguém pede documentos.</p>
+<p>De lá trouxe dois conjuntos de óleos curativos. Em cada frasquinho vivia um jardim.</p>
+<p>— Porquê dois? — perguntou Myroliub, quando se abraçaram em Espanha. — A noiva é só uma.</p>
+<p>— Mas filhas tens duas — disse o Sufi.</p>
+<p>As filhas abriram os frasquinhos, e o casamento cheirou a todos os jardins ao mesmo tempo. Depois os convidados discutiram que flores cresciam ali. Cada um dizia as que floriam na sua infância.</p>
+<p>Myroliub também bebeu o café. Afinal, era para isso que tinha vindo.</p>
+<p>E na manhã seguinte ao casamento a estrada estava deitada à porta, a olhar para oeste.</p>
+<p>— A Ásia é para o outro lado — lembrou o Sufi.</p>
+<p>— Ela espera — disse Myroliub. — Vamos a Portugal.</p>
+<h4>III. O homem à janela</h4>
+<p>Numa bomba de gasolina veio ter com eles um homem. Era de Chernivtsi e estava bem alegre da bebida. As palavras saíam-lhe a passear uma a uma e demoravam a encontrar o caminho de volta.</p>
+<p>Em compensação, alegrava-se por três.</p>
+<p>— São dos nossos! — gritava. — Rapazes! São dos nossos!</p>
+<p>Mostrou-lhes onde havia água. Depois mostrou outra vez, porque tinha gostado. Explicou as estradas, o tempo, a vida e, de novo, a água. Os amigos já estavam sentados no carro, e ele continuava à janela, sem se fartar de conversar. Via-se que há muito não encontrava ninguém a quem pudesse chamar «rapazes».</p>
+<p>Myroliub não o apressou. A estrada não fugia.</p>
+<p>E, de repente, o homem calou-se.</p>
+<p>Endireitou-se. Ficou uma cabeça mais alto. O vento parou na bomba de gasolina, e até o contador deixou de contar os litros. E a voz que se ouviu era grave, clara e calma, como um sino em dia de bom tempo:</p>
+<p>— Rapazes, eu vejo que vocês não estão a fugir. Vocês vão construir alguma coisa.</p>
+<p>O contador deu um estalido. O homem cambaleou, pestanejou e voltou a ser ele.</p>
+<p>— Pois então, a água — disse.</p>
+<p>Myroliub olhou para o Sufi. O Sufi olhou para Myroliub.</p>
+<p>— Ouviste?</p>
+<p>— Ouvi.</p>
+<p>— E quem era?</p>
+<p>— O homem — disse o Sufi. — Só que, por um minuto, inteiro.</p>
+<p>Não voltaram a falar disso. Mas dali em diante o carro seguiu mais suave, como se também a ele tivessem dito para onde ia.</p>
+<h4>IV. Cinco chamadas</h4>
+<p>De manhã cedo tocou o telefone. Myroliub dormia. O telefone tocou outra vez. Myroliub dormia e sorria. Foi assim cinco vezes.</p>
+<p>Há cartas que não se metem por baixo da porta. Entregam-se em mão.</p>
+<p>Quando acordou, Myroliub ligou de volta.</p>
+<p>— Rapazes! — alegrou-se o homem. — Vão a Portugal? Passem por Fátima!</p>
+<p>— E o que é isso?</p>
+<p>Fez-se silêncio do outro lado. Pelos vistos, o homem sentou-se.</p>
+<p>— Não sabem o que é Fátima? É como o Vaticano! Ali a Mãe de Deus cobre toda a gente com o seu manto.</p>
+<p>— Passamos por lá — disse Myroliub.</p>
+<p>— E depois a Nazaré. E ouçam bem. Depois do almoço não entrem no oceano. O oceano não gosta. Só de manhã!</p>
+<p>— Porquê?</p>
+<p>— Sei lá eu — disse o homem. — Ele não explica.</p>
+<p>Nunca mais o encontraram. Toda a vida Myroliub levara notícias aos outros. Agora tinham-lhe trazido uma a ele, e o carteiro era de Chernivtsi.</p>
+<h4>V. Nomes</h4>
+<p>Portugal começava por baixo, pela ponta quente. Ali, mesmo à beira da água, ficava a pequena vila de Monte Gordo. O oceano era meigo e não tinha pressa nenhuma, como um gato no parapeito da janela.</p>
+<p>Os amigos sentaram-se na areia e calaram-se. Não havia nada para fazer, e isso era muito bom.</p>
+<p>Dizem que cada terra tem os seus nomes para quem vem em paz. Não se entregam na fronteira nem se escrevem no passaporte. Estão na praia, como conchas, à espera da sua pessoa.</p>
+<p>Myroliub trazia consigo mais um nome, um nome das estrelas: Nalu. Assim o escreveram as estrelas quando ele nasceu. Inclinou-se para a água e disse baixinho:</p>
+<p>— Eu sou o Nalu. E aqui, como é que me chamo?</p>
+<p>A onda pegou no nome, levou-o, mostrou-o ao oceano e trouxe-o de volta.</p>
+<p>A onda sussurrou na areia. Myroliub pôs-se à escuta.</p>
+<p>— Luciano — disse de repente.</p>
+<p>— Quem é esse? — perguntou o Sufi.</p>
+<p>— Acho que sou eu.</p>
+<p>Experimentou o nome como se experimenta uma camisa. Não apertava em lado nenhum. Tinha luz. E ainda sobrava nele um pouco de espaço, como se o nome não tivesse vindo inteiro e a outra metade esperasse mais à frente na estrada. Ele ainda não sabia que essa metade viajava com ele há muito tempo. Em casa chamavam-lhe Myroliub, o que ama a paz.</p>
+<p>O Sufi ficou sentado mais um pouco. Nunca apressava o que vem por si. Depois apanhou uma concha da areia, encostou-a ao ouvido e sorriu.</p>
+<p>— E eu sou o Rui.</p>
+<p>— Tão curto?</p>
+<p>— O resto, fico calado — disse o Sufi.</p>
+<p>Da vila saíram quatro: Myroliub, o Sufi, Luciano e Rui. Houve lugar no carro para todos.</p>
+<h4>VI. A cidade das luzes</h4>
+<p>Pensavam que iam ver uma igreja. Entravam, ficavam um pouco em silêncio e seguiam viagem.</p>
+<p>Mas em Fátima estava o mundo inteiro.</p>
+<p>Vinha gente de todos os lados: com cajados, com crianças, com bandeiras de países aonde até Skorokhod, o de passo veloz, levaria meio dia a correr. Milhares, dezenas de milhares, e a partir daí Myroliub perdeu a conta. Ninguém tinha combinado o dia com ele. Simplesmente dormira durante cinco chamadas, bebera um chá e chegara a horas.</p>
+<p>— O que aconteceu aqui? — perguntou a uma velhinha com uma vela.</p>
+<p>Ela falava à maneira dela, ele entendia à maneira dele, e tudo bateu certo.</p>
+<p>Em tempos, neste campo, três crianças guardavam ovelhas. E veio até elas uma Senhora, mais brilhante do que o sol. Podia ter ido ter com os reis, que têm cadeiras mais cómodas. Mas veio ter com os pastorinhos. E pediu uma coisa simples: rezem pela paz.</p>
+<p>— Pela paz — repetiu Myroliub.</p>
+<p>— E como se chamava a menina mais velha? — perguntou o Sufi.</p>
+<p>— Lúcia — disse a velhinha.</p>
+<p>O Sufi olhou para Luciano. Lúcia e Luciano. Dois nomes da mesma luz, só com cem anos e um campo entre eles.</p>
+<p>— Eu não o escolhi — disse Myroliub. — Veio por si.</p>
+<p>— Pois a ela também veio por si — respondeu o Sufi.</p>
+<p>A trouxinha com terra da Polésia aqueceu-lhe no peito.</p>
+<p>Escureceu. A velhinha inclinou a sua vela e acendeu a de Myroliub. Ele acendeu a do Sufi. O Sufi, a de outra pessoa. O fogo passava de mão em mão, e ninguém ficava com menos. Em breve o campo brilhava até ao fim, como se o céu se tivesse deitado a descansar.</p>
+<p>As pessoas cantavam em todas as línguas ao mesmo tempo. Saía uma só canção.</p>
+<p>Myroliub nunca na vida tinha estado entre tanta gente. E a alma encheu-se-lhe de alegria, assim, sem motivo, como acontece na infância.</p>
+<p>E depois sentiu um cuidado. Silencioso, de mãe. Como se alguém tivesse percorrido todo o campo, ajeitado o cobertor a cada um e não se tivesse esquecido de ninguém. Nem dele.</p>
+<p>— O manto — disse ele, lembrando-se da palavra do homem.</p>
+<p>E então a Mãe de Deus abençoou-os para o caminho. Não se ouviu uma palavra. Apenas a chama da vela se endireitou, o coração ficou leve, e a estrada em frente clareou, embora fosse noite.</p>
+<p>— Sentiste? — sussurrou Myroliub.</p>
+<p>— Senti — disse o Sufi. — Agora podemos ir.</p>
+<p>— Então é isto que se constrói — disse Myroliub baixinho.</p>
+<p>O Sufi fechou os olhos, para ver melhor.</p>
+<h4>VII. Manhã</h4>
+<p>De madrugada ficaram ainda um pouco no campo. Estava silencioso e cheirava a cera. E depois partiram para o oceano.</p>
+<p>Chegaram à Nazaré depois do almoço. O oceano estava deitado aos pés do farol, enorme e azul, a dar voltas no sono.</p>
+<p>— Vamos até à água? — perguntou o Sufi.</p>
+<p>— Depois do almoço não se pode — disse Myroliub. — O homem não deixou.</p>
+<p>Sentaram-se junto ao farol e não foram a lado nenhum. Foi um belo fim de tarde. O sol desceu sozinho até à água; a ele, pelos vistos, deixam.</p>
+<p>E de manhã o oceano já estava à espera. Fez rolar até aos pés de Myroliub uma onda pequenina, como quem põe na mesa uma folha em branco.</p>
+<p>— Bom dia — disse Myroliub.</p>
+<p>E entraram no oceano, mesmo por baixo do farol. A água estava fria e alegre. O Sufi soltou um «ah!» que se ouviu em toda a praia, e as gaivotas calaram-se com respeito. E Myroliub, com água pelo peito, ria-se no meio das ondas. O oceano embalava-o ao de leve, como se embalam os seus.</p>
+<p>— O homem tinha razão — disse o Sufi, quando conseguiu falar. — De manhã ele é bondoso.</p>
+<p>Saíram para a praia, molhados e novos.</p>
+<p>A onda acompanhou-os e recuou. Na areia ficou um círculo de pedrinhas. Certinho, como para uma fogueira.</p>
+<p>Myroliub tirou do bolso o coto da vela de Fátima e pô-lo no meio.</p>
+<p>— Ora vejam — disse o Sufi. — E dizias tu que ias à Ásia.</p>
+<p>— E vou à Ásia — respondeu Myroliub. — Só que primeiro preciso de ver aonde vou trazer depois a caravana.</p>
+<p>Ao longe, pela praia, corriam crianças. A menina mais pequena ficou para trás, parou e olhou muito tempo para Myroliub, como se tentasse lembrar-se do nome dele. Depois acenou-lhe e correu para apanhar os outros.</p>
+<p>— Conhece-la? — perguntou o Sufi.</p>
+<p>— Ainda não — sorriu Myroliub.</p>
+<p>E numa bomba de gasolina distante o homem de Chernivtsi parou de repente a meio de uma palavra, endireitou-se e olhou para oeste.</p>
+<p>— Chegaram — disse, com voz grave e clara.</p>
+<p>E foi mostrar a alguém onde havia água.</p>
+<p><i>Os dois</i></p>
+</div>
+</div>
+</details>
+</div>
 </div></section>
 
 <section id="no-business"><div class="w">
@@ -1456,7 +1935,8 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 {
 const btns=[...document.querySelectorAll('#m-lang a')];
 const pages=[...document.querySelectorAll('main section')].map(s=>s.id);
-function show(){let id=(location.hash||'#home').slice(1);let target=null;if(!pages.includes(id)){const el=document.getElementById(id);const sec=el&&el.closest('main section');if(sec){target=el;id=sec.id}else id='home'}document.querySelectorAll('main section').forEach(s=>s.classList.toggle('on',s.id===id));document.querySelectorAll('.tabs a').forEach(a=>{if(a.getAttribute('href')==='#'+id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});if(target)target.scrollIntoView({block:'start'});else window.scrollTo(0,0)}
+function talePane(){const h=location.hash.slice(1),el=h&&document.getElementById(h),p=el&&(el.classList.contains('tale-pane')?el:el.closest('.tale-pane'));if(!p)return;document.querySelectorAll('.tale-pane').forEach(x=>x.classList.toggle('on',x===p));document.querySelectorAll('.tale-switch a').forEach(a=>a.setAttribute('aria-selected',a.dataset.pane===p.id?'true':'false'))}
+function show(){talePane();let id=(location.hash||'#home').slice(1);let target=null;if(!pages.includes(id)){const el=document.getElementById(id);const sec=el&&el.closest('main section');if(sec){target=el;id=sec.id}else id='home'}document.querySelectorAll('main section').forEach(s=>s.classList.toggle('on',s.id===id));document.querySelectorAll('.tabs a').forEach(a=>{if(a.getAttribute('href')==='#'+id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});if(target&&target.classList.contains('tale-pane'))target=document.getElementById('tales');if(target)target.scrollIntoView({block:'start'});else window.scrollTo(0,0)}
 const lbtn=document.getElementById('lb-lang'),menu=document.getElementById('m-lang');
 function openMenu(o){menu.hidden=!o;lbtn.setAttribute('aria-expanded',o?'true':'false')}
 lbtn.addEventListener('click',()=>openMenu(menu.hidden));
