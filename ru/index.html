@@ -132,6 +132,9 @@ main section.on{display:block}
 .tale .less,.tale[open] .more{display:none}.tale[open] .less{display:inline}
 .tale .txt{padding:0 24px 24px;font-size:18px;line-height:1.75}.tale .txt h4{font:700 19px/1.3 Montserrat,sans-serif;color:var(--blue);margin:1.8em 0 .7em}
 .txt table{border-collapse:collapse;width:100%;max-width:760px;font-size:15px;line-height:1.45;margin:0 0 1.4em}.txt th,.txt td{border-bottom:1px solid var(--line);padding:10px 12px 10px 0;text-align:left;vertical-align:top;overflow-wrap:anywhere;hyphens:auto}.txt thead th{color:var(--blue)}.txt li{margin-bottom:.6em;max-width:68ch}.txt .bib{font-size:14px;line-height:1.55;overflow-wrap:anywhere}
+.go{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin-top:16px}.go a{display:block;padding:22px;border-radius:8px;background:var(--blue);color:#fff;text-decoration:none;border-bottom:4px solid var(--gold)}.go b{display:block;font:700 20px/1.2 Montserrat,sans-serif;margin-bottom:8px}.go a>span{font-size:15px;line-height:1.5}.go a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media(max-width:640px){.tabs .w{gap:0;justify-content:space-between}.tabs a{padding:15px 5px;font-size:14px}}
+.lib{list-style:none;margin:0;padding:0}.lib li{padding:14px 0;border-top:1px solid var(--line)}.lib a{font-weight:600;font-size:17px}.lib p{margin:4px 0 2px}.lib small{color:var(--mut);font-size:14px}.libh{font:700 17px/1.3 Montserrat,sans-serif;color:var(--blue);margin:26px 0 8px}.soon{background:var(--soft);padding:12px 16px;border-radius:6px}
 footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding:28px 0}
 @media(max-width:820px){.hero,.two{grid-template-columns:minmax(0,1fr)}.hero img{max-height:460px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -149,8 +152,8 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 
 <nav class="tabs" aria-label="Разделы"><div class="w">
 <a href="#home"><span class="r">Главная</span></a>
-<a href="#research"><span class="r">Исследования</span></a>
 <a href="#camels"><span class="r">О верблюдах</span></a>
+<a href="#works"><span class="r">Научные труды</span></a>
 <a href="#about"><span class="r">О нас</span></a>
 </div></nav>
 
@@ -170,6 +173,13 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <img src="/lucky-landing.jpg" width="900" height="1200" alt="Ворон Лаки садится между горбами верблюдицы Калимы, под ней сидит овчарка Макс">
 </div>
 </div>
+<div class="w"><h2 style="margin-top:clamp(32px,5vw,56px)"><span class="r">Что есть на сайте</span></h2>
+<div class="go">
+<a href="#camels"><b><span class="r">О верблюдах</span></b><span><span class="r">Исследования, статьи, подборка из разных стран и уход за Калимой.</span></span></a>
+<a href="#works"><b><span class="r">Научные труды</span></b><span><span class="r">Тюрьма и возвращение, медитация Махариши, высшая военная наука, ноосфера.</span></span></a>
+<a href="#tales"><b><span class="r">Сказки</span></b><span><span class="r">Сказки Полесья и суфийские сказки.</span></span></a>
+<a href="#about"><b><span class="r">О нас</span></b><span><span class="r">Кто мы, история Калимы, новости, фото и контакты.</span></span></a>
+</div></div>
 <div class="band" style="margin-top:clamp(32px,5vw,64px);padding-block:clamp(32px,5vw,56px)"><div class="w">
 <h2><span class="r">Чем мы занимаемся</span></h2>
 <div class="dirs">
@@ -181,9 +191,12 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 </div></div>
 </section>
 
-<section id="research"><div class="w">
-<div class="crumb"><span class="r">Исследования</span></div>
-<h2><span class="r">Синтез: ворон, собака, верблюд и человек</span></h2>
+<section id="camels"><div class="w">
+<div class="crumb"><span class="r">О верблюдах</span></div>
+<nav class="subnav" aria-label="Разделы страницы"><a href="#winter"><span class="r">Верблюд и зима</span></a><a href="#research"><span class="r">Наши исследования</span></a><a href="#articles"><span class="r">Статьи</span></a><a href="#world"><span class="r">Мир о верблюдах</span></a><a href="#blog"><span class="r">Интересное</span></a><a href="#care"><span class="r">Уход</span></a></nav>
+<h2 id="winter"><span class="r">Почему верблюд выдержит украинскую зиму</span></h2>
+<p><span class="r">Калима — двугорбая верблюдица (бактриан). Этот вид приспособлен к суровому континентальному климату.</span></p>
+<h2 id="research" style="margin-top:56px"><span class="r">Синтез: ворон, собака, верблюд и человек</span></h2>
 <p><span class="r">Прежде всего мы занимаемся научно-исследовательской работой. Ворон, собака, верблюд и человек — четыре компонента, которые в природе очень редко пересекаются вместе. Мы наблюдаем, как они синтезируются в одну семью под наблюдением человека: кто с кем дружит, кто как играет и как они взаимодействуют между собой.</span></p>
 <div class="two">
 <div>
@@ -263,12 +276,32 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <ol class="bib"><li>Frege G. Über Sinn und Bedeutung. <i>Zeitschrift für Philosophie und philosophische Kritik</i>, 1892, 100, 25–50.</li><li>Goffman E. <i>Frame Analysis: An Essay on the Organization of Experience</i>. Harvard University Press, 1974.</li><li>Nagel T. What Is It Like to Be a Bat? <i>The Philosophical Review</i>, 1974, 83(4), 435–450.</li><li>Thomas W. I., Thomas D. S. <i>The Child in America: Behavior Problems and Programs</i>. New York: Knopf, 1928, 571–572.</li><li>Merton R. K. The Self-Fulfilling Prophecy. <i>The Antioch Review</i>, 1948, 8(2), 193–210.</li><li>Crum A. J., Salovey P., Achor S. <a href="https://pubmed.ncbi.nlm.nih.gov/23437923/">Rethinking Stress: The Role of Mindsets in Determining the Stress Response</a>. <i>Journal of Personality and Social Psychology</i>, 2013, 104(4), 716–733.</li><li>Зеланд В. <i>Трансерфинг реальности. Ступень IV: Управление реальностью</i>. СПб.: Весь, 2006.</li><li>Jussim L., Harber K. D. <a href="https://www.gwern.net/doc/statistics/bias/publication/2005-jussim.pdf">Teacher Expectations and Self-Fulfilling Prophecies</a>. <i>Personality and Social Psychology Review</i>, 2005, 9(2).</li><li>Oettingen G., Mayer D. <a href="https://doi.org/10.1037/0022-3514.83.5.1198">The Motivating Function of Thinking About the Future: Expectations Versus Fantasies</a>. <i>Journal of Personality and Social Psychology</i>, 2002, 83(5), 1198–1212.</li><li>Olenenko A. <a href="https://www.environmentandsociety.org/arcadia/ukraine-and-camels-features-incorporation-steppe-landscape">Ukraine and Camels: Features of the Incorporation into the Steppe Landscape</a>. <i>Environment &amp; Society Portal, Arcadia</i>, 2015, no. 22.</li></ol>
 </div>
 </details>
-</div></section>
-
-<section id="camels"><div class="w">
-<div class="crumb"><span class="r">О верблюдах</span></div>
-<h2><span class="r">Почему верблюд выдержит украинскую зиму</span></h2>
-<p><span class="r">Калима — двугорбая верблюдица (бактриан). Этот вид приспособлен к суровому континентальному климату.</span></p>
+<h3 id="world" style="margin-top:56px"><span class="r">Мир о верблюдах</span></h3>
+<p><span class="r">Что говорят и исследуют о верблюдах в разных странах. Подборка пополняется.</span></p>
+<h4 class="libh"><span class="r">Китай</span></h4>
+<ul class="lib">
+<li><a href="https://www.mdpi.com/2076-2615/16/5/772" target="_blank" rel="noopener"><span class="r">Верблюд и человек в Китае: от неолита до империи</span></a><p><span class="r">Что кости и культура рассказывают о роли бактриана в дальних связях.</span></p><small>Animals, MDPI</small></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9374477" target="_blank" rel="noopener"><span class="r">Происхождение и одомашнивание бактриана</span></a><p><span class="r">Обзор генетических исследований. Более 90% бактрианов живут в Китае, Монголии и Казахстане.</span></p><small>PMC</small></li>
+</ul>
+<h4 class="libh"><span class="r">Монголия</span></h4>
+<ul class="lib">
+<li><a href="https://ich.unesco.org/en/USL/01061" target="_blank" rel="noopener"><span class="r">Обряд уговаривания верблюдицы</span></a><p><span class="r">Пастухи пением просят мать принять верблюжонка. В списке наследия, требующего срочной охраны, с 2015 года.</span></p><small>ЮНЕСКО / UNESCO</small></li>
+<li><a href="https://agris.fao.org/search/en/records/6800efbfdd564a9a8282a176" target="_blank" rel="noopener"><span class="r">Роль двугорбого верблюда в Монголии</span></a><p><span class="r">Приспособленность, хозяйство и культура, 2025.</span></p><small>AGRIS, FAO</small></li>
+</ul>
+<h4 class="libh"><span class="r">Казахстан и Средняя Азия</span></h4>
+<ul class="lib">
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9374522" target="_blank" rel="noopener"><span class="r">Верблюдоводство в Казахстане и его будущее</span></a><p><span class="r">Страна, где рядом живут и бактрианы, и дромадеры.</span></p><small>PMC</small></li>
+<li><a href="https://link.springer.com/article/10.1186/s13570-020-0159-3" target="_blank" rel="noopener"><span class="r">Скрещивание дромадера и бактриана в Турции и Казахстане</span></a><p><span class="r">Древняя практика, давшая караванам сильных вьючных животных.</span></p><small>Pastoralism, 2020</small></li>
+<li><a href="https://academic.oup.com/af/article/12/4/71/6663968" target="_blank" rel="noopener"><span class="r">Туркменская арвана и гибриды</span></a><p><span class="r">О молочной породе дромадеров туркменского происхождения.</span></p><small>Animal Frontiers, 2022</small></li>
+</ul>
+<h4 class="libh"><span class="r">Аравия</span></h4>
+<ul class="lib">
+<li><a href="https://ich.unesco.org/en/RL/alheda-a-oral-traditions-of-calling-camel-flocks-01717" target="_blank" rel="noopener"><span class="r">Альхедаа: как зовут верблюдов в пустыне</span></a><p><span class="r">Напевы погонщиков Саудовской Аравии, Омана и Эмиратов. Верблюд узнаёт голос своего пастуха. В списке наследия с 2022 года.</span></p><small>ЮНЕСКО / UNESCO</small></li>
+</ul>
+<h4 class="libh"><span class="r">Латинская Америка</span></h4>
+<ul class="lib">
+<li><a href="https://www.fao.org/americas/news/news-detail/camelidos-medio-subsistencia-altiplanos-andinos/en" target="_blank" rel="noopener"><span class="r">Верблюдовые Анд: ламы, альпаки, викуньи, гуанако</span></a><p><span class="r">Дают средства к жизни около 200 000 семей. В Южной Америке их более 12 миллионов.</span></p><small>ФАО / FAO</small></li>
+</ul>
 <h3 id="blog" style="margin-top:48px"><span class="r">Интересное о верблюдах</span></h3>
 <p><span class="r">Рекорды, истории и удивительные факты о верблюдах со всего мира.</span></p>
 <ol class="tl">
@@ -289,6 +322,62 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <div class="fact"><b><span class="r">Навес</span></b><span class="r">Достаточно навеса, под которым можно спрятаться от дождя и снега. Всё остальное время — открытый выгул.</span></div>
 </div>
 <p class="note" style="margin-top:14px"><span class="r">Это наш собственный опыт содержания Калимы.</span></p>
+</div></section>
+
+<section id="works"><div class="w">
+<div class="crumb"><span class="r">Научные труды</span></div>
+<nav class="subnav" aria-label="Разделы страницы"><a href="#prison"><span class="r">Пенитенциарная система</span></a><a href="#tm"><span class="r">Трансцендентальная медитация Махариши</span></a><a href="#invincibility"><span class="r">Высшая военная наука</span></a><a href="#noosphere"><span class="r">Ноосфера</span></a></nav>
+<h2><span class="r">Научные труды</span></h2>
+<p><span class="r">Исследования Руслана Скорохода и источники, на которые они опираются. Четыре отдела: читайте, а потом обсудим.</span></p>
+<div class="proj" id="prison"><h3><span class="r">Пенитенциарная система</span></h3>
+<p><span class="r">Как человек возвращается после тюрьмы. В основе отдела — трансцендентальная медитация Махариши, рядом — опыт и исследования со всего мира.</span></p>
+<p class="soon"><b><span class="r">Готовим к публикации</span>:</b> <span class="r">«Реабилитация заключённых: опыт разных стран».</span></p>
+<h4 class="libh"><span class="r">Источники</span></h4>
+<ul class="lib">
+<li><a href="https://www.tandfonline.com/doi/abs/10.1300/J076v36n01_14" target="_blank" rel="noopener"><span class="r">Сенегал: медитация в тюрьмах целой страны</span></a><p><span class="r">Обучение прошло в 31 из 34 тюрем. Данные сообщила тюремная администрация, группы сравнения не было.</span></p><small>Journal of Offender Rehabilitation, 2003</small></li>
+<li><a href="https://ojp.gov/ncjrs/virtual-library/abstracts/transcendental-meditation-program-and-criminal-recidivism" target="_blank" rel="noopener"><span class="r">Калифорния: медитация и рецидив</span></a><p><span class="r">259 условно освобождённых. Медитацию они выбирали добровольно.</span></p><small>OJP, США / USA, 1987</small></li>
+<li><a href="https://www.eurekalert.org/news-releases/710181" target="_blank" rel="noopener"><span class="r">Орегон: медитация и травма</span></a><p><span class="r">181 человек, группы по жребию: симптомы травмы ниже на 47% за четыре месяца. Оплатил Фонд Дэвида Линча.</span></p><small>EurekAlert, 2016</small></li>
+<li><a href="https://www.nber.org/reporter/2020number1/benefits-rehabilitative-incarceration" target="_blank" rel="noopener"><span class="r">Норвегия: тюрьма, которая возвращает к работе</span></a><p><span class="r">Заключение снижало вероятность нового преступления на 27 процентных пунктов за пять лет.</span></p><small>NBER, 2020</small></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/20332328/" target="_blank" rel="noopener"><span class="r">Медитация в тюрьмах: обзор</span></a><p><span class="r">Обзорная статья 2011 года, оценка в целом положительная.</span></p><small>PubMed</small></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8376657" target="_blank" rel="noopener"><span class="r">Психологические программы в тюрьмах и рецидив</span></a><p><span class="r">Эффект скромный; лучше работает помощь, которая продолжается после выхода.</span></p><small>PMC, 2021</small></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10933794" target="_blank" rel="noopener"><span class="r">Рецидив в разных странах</span></a><p><span class="r">Почему страны нельзя сравнивать напрямую.</span></p><small>PMC, 2024</small></li>
+</ul>
+<p class="note"><span class="r">Подборка пополняется.</span></p>
+</div>
+<div class="proj" id="tm"><h3><span class="r">Трансцендентальная медитация Махариши</span></h3>
+<p><span class="r">Что измеряли учёные: давление, тревожность, психическое здоровье.</span></p>
+<p class="soon"><b><span class="r">Готовим к публикации</span>:</b> <span class="r">первый обзорный труд отдела.</span></p>
+<h4 class="libh"><span class="r">Источники</span></h4>
+<ul class="lib">
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/35412731/" target="_blank" rel="noopener"><span class="r">Медитация и давление: метаанализ</span></a><p><span class="r">18 исследований, 1207 человек: небольшое снижение систолического давления.</span></p><small>J Cardiovasc Nurs, 2022</small></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/24107199/" target="_blank" rel="noopener"><span class="r">Медитация и тревожность</span></a><p><span class="r">16 рандомизированных исследований, 1295 участников.</span></p><small>J Altern Complement Med, 2014</small></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/pmid/35329068" target="_blank" rel="noopener"><span class="r">Медитации с мантрой и психическое здоровье</span></a><p><span class="r">Систематический обзор, среди методов и трансцендентальная медитация.</span></p><small>PMC, 2022</small></li>
+</ul>
+<p class="note"><span class="r">Медитация не заменяет лечение. Часть исследований провели авторы, связанные с движением Махариши.</span></p>
+</div>
+<div class="proj" id="invincibility"><h3><span class="r">Высшая военная наука</span></h3>
+<p><span class="r">Министерство несокрушимости. Идея Махариши: высшая победа та, при которой враг не появляется. Здесь собираем исследования именно о несокрушимости.</span></p>
+<p class="soon"><b><span class="r">Готовим к публикации</span>:</b> <span class="r">первый труд о несокрушимости.</span></p>
+<h4 class="libh"><span class="r">Источники</span></h4>
+<ul class="lib">
+<li><a href="https://ideas.repec.org/a/sae/jocore/v32y1988i4p776-812.html" target="_blank" rel="noopener"><span class="r">Международный проект мира на Ближнем Востоке</span></a><p><span class="r">Авторы проверяли, снижает ли групповая медитация насилие в Израиле и Ливане.</span></p><small>Journal of Conflict Resolution, 1988</small></li>
+<li><a href="https://pure.psu.edu/en/publications/a-methodological-critique-of-a-test-of-the-effects-of-the-maharis/" target="_blank" rel="noopener"><span class="r">Критика метода: Филип Шродт</span></a><p><span class="r">Указывает на существенные методологические проблемы этого исследования.</span></p><small>Journal of Conflict Resolution, 1990</small></li>
+<li><a href="https://ideas.repec.org/a/sae/jocore/v34y1990i4p756-768.html" target="_blank" rel="noopener"><span class="r">Ответ авторов</span></a><p><span class="r">Орм-Джонсон, Александер и Дэвис отвечают на критику.</span></p><small>Journal of Conflict Resolution, 1990</small></li>
+<li><a href="https://journalofscientificexploration.org/index.php/jse/article/view/100/38" target="_blank" rel="noopener"><span class="r">Сознание как поле: ответ критикам</span></a><p><span class="r">Орм-Джонсон и Оутс, 2009.</span></p><small>Journal of Scientific Exploration, 2009</small></li>
+</ul>
+<p class="note"><span class="r">Влияние групповой медитации на войны остаётся в науке спорным. Поэтому рядом стоят и работы авторов, и критика.</span></p>
+</div>
+<div class="proj" id="noosphere"><h3><span class="r">Академия ноосферного развития и социализации</span></h3>
+<p><span class="r">Идеи Владимира Вернадского, первого президента Украинской академии наук: как человеческая мысль становится силой, меняющей планету.</span></p>
+<p class="soon"><b><span class="r">Готовим к публикации</span>:</b> <span class="r">первый труд академии.</span></p>
+<h4 class="libh"><span class="r">Источники</span></h4>
+<ul class="lib">
+<li><a href="https://monoskop.org/images/5/59/Vernadsky_WI_1945_The_Biosphere_and_the_Noosphere.pdf" target="_blank" rel="noopener"><span class="r">Вернадский: «Биосфера и ноосфера»</span></a><p><span class="r">Статья самого Вернадского, на английском.</span></p><small>American Scientist, 1945</small></li>
+<li><a href="https://irbis-nbuv.gov.ua/E_LIB/PDF/vern138.pdf" target="_blank" rel="noopener"><span class="r">Вернадский и Украина: избранные труды</span></a><p><span class="r">Издание Национальной библиотеки Украины, на украинском.</span></p><small>НБУВ / Vernadsky National Library, 2011</small></li>
+<li><a href="https://www.sociostudies.org/almanac/articles/the_noospheric_concept_of_evolution-_globalization_and_big_history/" target="_blank" rel="noopener"><span class="r">Ноосферная концепция эволюции</span></a><p><span class="r">Глобализация и большая история через идеи Вернадского.</span></p><small>Sociostudies</small></li>
+</ul>
+<p class="note"><span class="r">Подборка пополняется.</span></p>
+</div>
 </div></section>
 
 <section id="about"><div class="w">
