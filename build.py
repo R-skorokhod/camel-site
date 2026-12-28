@@ -30,6 +30,7 @@ T = {
  'Руслан Скороход і Каліма взимку біля годівниці з сіном': ('Руслан Скороход и Калима зимой у кормушки с сеном','Ruslan Skorokhod and Kalima in winter by the hay feeder','Ruslan Skorokhod e a Kalima no inverno junto à manjedoura com feno'),
  'Пачка кави з верблюдом': ('Пачка кофе с верблюдом','A coffee pack with a camel','Pacote de café com um camelo'),
  'Пес Макс і Каліма відпочивають поруч біля огорожі': ('Пёс Макс и Калима отдыхают рядом у ограды','Max the dog and Kalima resting side by side by the fence','O cão Max e a Kalima a descansar lado a lado junto à cerca'),
+ 'Марка «Шлях Каліми»: карта від Шаоліня до Ла-Паса': ('Марка «Путь Калимы»: карта от Шаолиня до Ла-Паса','The “Kalima’s Way” stamp: a map from Shaolin to La Paz','Selo «O Caminho da Kalima»: mapa de Shaolin a La Paz'),
  'Розділи': ('Разделы','Sections','Secções'), 'Розділи сторінки': ('Разделы страницы','On this page','Secções da página'), 'Фото': ('Фото','Photo','Foto'),
 }
 src = open('src/site.txt', encoding='utf-8').read()
