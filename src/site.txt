@@ -132,6 +132,7 @@ main section.on{display:block}
 @media(max-width:640px){.tabs .w{gap:0 6px;flex-wrap:wrap;justify-content:center}.tabs a{padding:10px 8px;font-size:14px}}
 .chron li{padding-bottom:22px}.chron h4{font:700 18px/1.3 Montserrat,sans-serif;color:var(--blue);margin:2px 0 4px}.chron p{margin:0 0 4px}.chron .when{font-size:14px;color:var(--mut)}.chron .when b{color:var(--blue)}.chron a{font-weight:600;font-size:15px}
 .work figure{margin:16px 0}.work .tl h4{margin-top:2px}.work h3{margin-top:44px}.work h4{margin-top:28px}.work .lead{font-size:1.15em}.work .by{color:var(--mut)}.work .sig{margin-top:40px}.work table{display:block;overflow-x:auto;border-collapse:collapse;margin:16px 0}.work th,.work td{border-bottom:1px solid var(--line);padding:10px 14px 10px 0;text-align:left;vertical-align:top;min-width:150px;font-size:16px}.work th{color:var(--blue)}
+.tale .stamp img{width:100%;max-width:560px;height:auto;border-radius:4px}
 .lib{list-style:none;margin:0;padding:0}.lib li{padding:14px 0;border-top:1px solid var(--line)}.lib a{font-weight:600;font-size:17px}.lib p{margin:4px 0 2px}.lib small{color:var(--mut);font-size:14px}.libh{font:700 17px/1.3 Montserrat,sans-serif;color:var(--blue);margin:26px 0 8px}.soon{background:var(--soft);padding:12px 16px;border-radius:6px}
 footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding:28px 0}
 @media(max-width:820px){.hero,.two{grid-template-columns:minmax(0,1fr)}.hero img{max-height:460px}}
@@ -2056,6 +2057,655 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>E um dia seguirá por elas uma caravana. Levará cartas, com passo leve, da Ucrânia para o mundo inteiro.</p>
 <p>Vasylisk erguerá a lanterna, e a névoa abrir-se-á.</p>
 <p>E cada carta chegará.</p>
+</div>
+</div>
+</details>
+<details class="tale" id="tale-kalima-i-slovo">
+<summary><h3><span class="u">Каліма і слово</span><span class="r">Калима и слово</span><span class="e">Kalima and the Word</span><span class="pt">Kalima e a Palavra</span></h3><p><span class="u">Казка про шлях зі сходу на захід, з марками до кожної глави</span><span class="r">Сказка о пути с востока на запад, с марками к каждой главе</span><span class="e">A tale of a journey from east to west, with a stamp for every chapter</span><span class="pt">Um conto sobre o caminho de leste para oeste, com um selo para cada capítulo</span></p><b class="more"><span class="u">Читати казку</span><span class="r">Читать сказку</span><span class="e">Read the tale</span><span class="pt">Ler o conto</span></b><b class="less"><span class="u">Згорнути</span><span class="r">Свернуть</span><span class="e">Close</span><span class="pt">Fechar</span></b></summary>
+<div class="txt">
+<div class="u" lang="uk">
+<p class="stamp"><img src="stamp-shlyakh.jpg" width="1200" height="880" loading="lazy" alt="Марка «Шлях Каліми»: карта від Шаоліня до Ла-Паса"></p>
+<h4>I. Молодий Ліс</h4>
+<p class="stamp"><img src="stamp-shaolin.jpg" width="960" height="704" loading="lazy" alt="Марка «Шаолінь»"></p>
+<p>У Молодому Лісі, біля стін Шаоліня, скороход Миролюб прощався з ченцями. Він прийшов учитися терпінню, а йшов із караваном.</p>
+<p>— У нас тебе звуть Джан Лу, — сказав старий чернець. — Кожна земля дає своє ім’я тому, хто приходить із миром. Збирай їх дорогою.</p>
+<p>І простягнув йому лист.</p>
+<p>— Ти поштар. Достав. У ньому одне слово.</p>
+<p>— Кому?</p>
+<p>— Іди за сонцем. Тільки не чіпляйся за літери: у кожній країні слово зазвучить по-своєму.</p>
+<h4>II. Вічне синє небо</h4>
+<p class="stamp"><img src="stamp-mongolia.jpg" width="960" height="704" loading="lazy" alt="Марка «Монголія»"></p>
+<p>У Монголії біля вогнища сиділи шамани і слухали небо. Старший ударив у бубон, і зі степу вийшов молодий верблюд, сильний і гордий.</p>
+<p>— Небо каже, це наречений, — мовив шаман і пов’язав йому на шию синій хадак. — Він швидший за вітер, але не знає, куди бігти.</p>
+<p>— Я знаю, — сказав Миролюб. — На Поліссі на нього чекають.</p>
+<p>Він поклав лист нареченому в сумку.</p>
+<p>— Чому мені? — здивувався той. — Адже поштар ти.</p>
+<p>— А я доставляю не листи, — усміхнувся Миролюб. — Я доставляю тих, кому час зустрітися.</p>
+<h4>III. Пісня на тисячу кроків</h4>
+<p class="stamp"><img src="stamp-kazakhstan.jpg" width="960" height="704" loading="lazy" alt="Марка «Казахстан»"></p>
+<p>У Казахстані степом ішла тисяча верблюдів, а попереду їхали акини з домбрами. Наречений рвонув, обігнав усіх і надвечір лишився сам. Тихо. Ні кроку, ні пісні.</p>
+<p>Він повернувся.</p>
+<p>— Швидко бігаєш, — сказав старий акин. — А пісню однією ногою не заспіваєш.</p>
+<p>І заспівав. Тисяча верблюдів пішла в лад, і наречений почув: караван і є пісня. Кожен крок у ній нота, а хто відстав, на того чекають, як чекають на приспів.</p>
+<p>Коли він навчився чути всіх, акини поставили його першим. А наймолодший акин закинув домбру за спину й пішов слідом: на весіллі без пісні не можна.</p>
+<h4>IV. Стіл край дороги</h4>
+<p class="stamp"><img src="stamp-caucasus.jpg" width="960" height="704" loading="lazy" alt="Марка «Кавказ»"></p>
+<p>Перепливли Каспій. За ним здійнялися гори. Край дороги стояв довгий стіл, а за ним сиділи діди, такі давні, що гори кликали їх на ім’я.</p>
+<p>— Сідайте, — сказав тамада. — Куди поспішаєте?</p>
+<p>— Несу слово, — відповів наречений. — Боюся запізнитися.</p>
+<p>Діди засміялися.</p>
+<p>— Мені сто двадцять років, — сказав тамада. — І я жодного разу не запізнився туди, де на мене чекають.</p>
+<p>Він підняв ріг:</p>
+<p>— За тих, хто в дорозі! І за ту, що чекає!</p>
+<h4>V. Біла хата</h4>
+<p class="stamp"><img src="stamp-ukraine.jpg" width="960" height="704" loading="lazy" alt="Марка «Каліма», Полісся"></p>
+<p>На Поліссі, біля білої хати, сидів Сквиртовлас і тихо награвав. Він беріг місце, поки друг ходив світом. Поруч стояла біла верблюдиця Каліма і слухала. Раптом вона підвела голову.</p>
+<p>— Ідуть, — зрозумів Сквиртовлас. Вони з Калімою давно розмовляли серцем.</p>
+<p>З-за лісу вийшов караван. Попереду йшов Миролюб, а за ним наречений із синім хадаком на шиї.</p>
+<p>— Зберіг? — спитав Миролюб.</p>
+<p>— Зберіг, — відповів Сквиртовлас. — Привів?</p>
+<p>— Привів.</p>
+<p>І друзі обнялися. А Каліма дивилася на нареченого.</p>
+<p>— Довго ж ти йшов, — сказала вона.</p>
+<p>— Я прибіг би раніше. Але тоді прийшов би сам.</p>
+<p>Вона глянула йому за спину. Там стояв увесь караван, і ніхто не відстав.</p>
+<p>— Я приніс слово, — сказав наречений. — Тільки не знаю, кому.</p>
+<p>— А мене звуть Каліма. Мовою пустелі це і значить «слово».</p>
+<p>Він схилив голову і віддав їй лист та синій хадак.</p>
+<p>— А як звуть тебе? — спитала вона.</p>
+<p>— Не знаю. У степу мене звали просто «наречений».</p>
+<p>Каліма підійшла і шепнула йому на вухо ім’я. Яке, чув тільки Сквиртовлас. Але він усміхнувся й нікому не сказав.</p>
+<p>На весіллі акин ударив по струнах домбри, Сквиртовлас підхопив. Грали добре, а все ніби бракувало одного голосу. І тут на дорозі з’явився дід із кобзою.</p>
+<p>— Я йшов повз, — сказав кобзар. — Та пісня покликала.</p>
+<p>Він сів між ними, і пісня стала цілою.</p>
+<p>Три дні гуляло село. На четвертий Миролюб сказав:</p>
+<p>— Ну що, брате, поїхали далі?</p>
+<p>Сквиртовлас озирнувся на хату.</p>
+<p>— А хто залишиться?</p>
+<p>— Я, — сказав кобзар. — Мене сюди пісня привела. Хай тут і живе, а я при ній.</p>
+<p>— Тепер понесемо разом, — сказала Каліма і взяла лист.</p>
+<h4>VI. Драгобрат</h4>
+<p class="stamp"><img src="stamp-dragobrat.jpg" width="960" height="704" loading="lazy" alt="Марка «Драгобрат»"></p>
+<p>Дорога пішла вгору. Почалися Карпати. Спершу зникли поля, потім скінчився ліс, а потім скінчилася й сама дорога. Лишилися сніг, хмари й гора.</p>
+<p>— Тут хтось живе? — спитав наречений. Він народився в степу й ніколи не ходив так високо.</p>
+<p>— Живе, — сказав Миролюб. — Бачиш вогник?</p>
+<p>Нагорі, під самим небом, світилося вікно. На порозі стояв Орій і тримав ліхтар.</p>
+<p>— Я запалюю його щовечора, — сказав він. — Раптом хтось іде.</p>
+<p>— І часто приходять? — спитав наречений.</p>
+<p>— Караван — уперше. Але ліхтар не знає, на кого чекає. Він просто світить.</p>
+<p>Орій відчинив усі двері. Верблюдам постелив сіна, людям налив гарячого чаю з гірськими травами. Не спитав ні звідки вони, ні чи надовго.</p>
+<p>— Скільки ми тобі винні? — спитали вранці погоничі.</p>
+<p>— Як зветься моя гора? — спитав у відповідь Орій.</p>
+<p>— Драгобрат.</p>
+<p>— Ось і відповідь. Хіба дорогий брат платить у домі брата?</p>
+<p>Наречений довго дивився вниз. Звідси було видно все: і степ, звідки він прийшов, і край землі, куди вони йшли.</p>
+<p>— Тепер я зрозумів, навіщо потрібні гори, — сказав він. — Щоб побачити, що дорога одна.</p>
+<p>Орій вийшов провести їх із ліхтарем, хоча вже розвиднілося.</p>
+<p>— А ліхтар навіщо? — здивувалася Каліма.</p>
+<p>— Щоб ви знали, куди повернутися.</p>
+<h4>VII. Вії Каліми</h4>
+<p class="stamp"><img src="stamp-spain.jpg" width="960" height="704" loading="lazy" alt="Марка «Каліма», вітер із піском"></p>
+<p>В Іспанії небо стало рудим. Назустріч каравану летів вітер, повний піску. Млини махали крилами, люди затуляли обличчя руками.</p>
+<p>— Я Каліма! — гудів вітер. — Я несу піски!</p>
+<p>— І я Каліма, — відповіла біла верблюдиця. — Я несу слово.</p>
+<p>Вітер розгубився й закружляв на місці.</p>
+<p>— Не гнівайся на них, — сказав він тихіше. — Я не хочу зла. Я просто не вмію нести інакше. Від мене всі заплющують очі.</p>
+<p>— А я від тебе не заплющую. Поглянь.</p>
+<p>Вітер зазирнув їй в очі. Навколо них росли вії, довгі й густі, як очерет біля річки. Пісок лягав на них і тихо осипався, а очі дивилися ясно.</p>
+<p>Тоді Каліма піднялася на пагорб, вище за млини, і повільно опустила вії. І тінь від них лягла на всю Іспанію: на поля, на білі доми, на дітей, що бігли зі школи.</p>
+<p>— Хай пісок пролетить повз ваші очі, — сказала вона. — Хай очі ваші бачать далеко, а серце ще далі.</p>
+<p>Люди прибрали руки від облич. Пісок летів, золотий на сонці, і нікому не потрапляв в очі. І всі вперше побачили, який він гарний.</p>
+<p>Відтоді в Іспанії, коли приходить рудий вітер, бабусі кажуть дітям:</p>
+<p>— Не бійся. Це Каліма кліпнула.</p>
+<p>А вітер пішов за караваном, тихий і попутний. Він ніс піски до самого океану і там, у Назаре, дбайливо поклав їх на берег.</p>
+<h4>VIII. Сьома хвиля</h4>
+<p class="stamp"><img src="stamp-nazare.jpg" width="960" height="704" loading="lazy" alt="Марка «Калма», Назаре"></p>
+<p>У Назаре на піску сиділи рибачки. На кожній було сім синіх спідниць: по одній на кожну хвилю, що приходить з океану. Вони сиділи поруч, дивилися на воду й рахували:</p>
+<p>— Перша хвиля. Друга. Третя…</p>
+<p>Так рахували їхні матері й бабусі. На сьомій хвилі море стихає, і тоді човен може повернутися додому.</p>
+<p>— На кого ви чекаєте? — спитала Каліма.</p>
+<p>— На своїх, — відповіла найстарша. — Я чекаю відтоді, як мої коси були чорними. Мені кажуть: годі. А я не вмію годі. Я вмію чекати.</p>
+<p>Каліма лягла поруч із нею на теплий пісок. Вітер, що йшов за караваном від самої Іспанії, ліг біля її ніг і заснув. І стало так тихо, як не бувало в Назаре ніколи.</p>
+<p>— Перша хвиля, — прошепотіли рибачки. — Друга…</p>
+<p>Сьома хвиля не прийшла. Океан став гладеньким, як дзеркало.</p>
+<p>— Calma, — сказала стара рибачка. — Спокій.</p>
+<p>— Я принесла вам звістку, — сказала Каліма. — Хто щиро чекав, той дочекався.</p>
+<p>І на гладенькій воді, там, де сонце торкається океану, з’явилося вітрило. Біле, складене, як лист.</p>
+<p>Стара рибачка підвелася першою. Вона впізнала свого раніше, ніж побачила, як упізнають кроки за дверима. Моряк зійшов на берег, сивий, як вона.</p>
+<p>— Довго ж ти плив, — сказала вона.</p>
+<p>— Я плив на твій голос. Ти щодня рахувала хвилі, а я рахував разом із тобою.</p>
+<p>І до кожної, хто чекала, прийшов її моряк. На березі сміялися, плакали й танцювали, і сім синіх спідниць кружляли, як сім хвиль.</p>
+<p>А до Миролюба підбігли діти.</p>
+<p>— Ти хто? — спитали вони.</p>
+<p>— Поштар. Несу мир.</p>
+<p>— Отже, ти Лусіану да Пас, — вирішили діти. — Світло і мир.</p>
+<p>Уранці моряки сказали каравану:</p>
+<p>— Корабель наш тепер вільний. Ми вдома. Беріть його, вам же далі.</p>
+<h4>IX. Долоня океану</h4>
+<p class="stamp"><img src="stamp-ocean.jpg" width="960" height="704" loading="lazy" alt="Марка «Через океан»"></p>
+<p>Корабель стояв біля берега, але Каліма не поспішала. Вона підійшла до самої води і вклонилася.</p>
+<p>— Добрий день, Океане. Нас багато: верблюди, погоничі, пісні, один лист і один заснулий вітер. Можна нам до тебе?</p>
+<p>За нею вклонився наречений, за нареченим Миролюб і Сквиртовлас, а за ними весь караван.</p>
+<p>Океан бачив багато кораблів. Одні його боялися, другі з ним сперечалися, треті хотіли перемогти. А щоб отак, усім домом, прийшли й привіталися, такого він не пам’ятав.</p>
+<p>Він тихенько зітхнув, і перша хвиля торкнулася ніг Каліми. Вона була тепла.</p>
+<p>— Заходьте, — сказав Океан.</p>
+<p>І підставив кораблю долоню.</p>
+<p>Він нічого не розсував і нічим не гримів. Просто ніс, як несуть сплячу дитину з однієї кімнати до іншої: м’яко, щоб не розбудити. Великі хвилі ступали навшпиньки. Маленькі підбігали до борту подивитися на верблюдів і тікали розповідати далі.</p>
+<p>Уночі зорі лягли на воду, і не збагнути було, де кінчається океан і починається небо.</p>
+<p>— Я думав, у нього немає берегів, — прошепотів наречений.</p>
+<p>— Є, — сказала Каліма. — Він тримає обидва за руки.</p>
+<p>Океан почув і всміхнувся. Від цієї усмішки корабель ледь гойднуло, як колиску.</p>
+<p>Так і доніс він їх, від порту до порту, від долоні до долоні. А біля другого берега поправив хвилею вітрило, як поправляють комір, проводжаючи в дорогу.</p>
+<p>— Дякую, — сказала Каліма. — Чим тобі віддячити?</p>
+<p>— Ти привіталася, — відповів Океан.</p>
+<p>І наостанок викотив до її ніг маленький гладенький камінь. Він обточував його тисячу років і все не знав, для кого.</p>
+<h4>X. Камінь для гори</h4>
+<p class="stamp"><img src="stamp-callao.jpg" width="960" height="704" loading="lazy" alt="Марка «Кальяо»"></p>
+<p>У гавані Кальяо гойдалися рибалки на човнах з очерету. Сиділи на них верхи, як на кониках, і кожен, перш ніж махнути веслом, шепотів океанові: «Добрий день».</p>
+<p>— Ви теж вітаєтеся! — зраділа Каліма.</p>
+<p>— А як же, — сказав старий рибалка. — Він сьогодні зі світанку тихий. Ми одразу зрозуміли: несе когось дорогого.</p>
+<p>Він побачив біля її ніг гладенький камінь і зняв шапку.</p>
+<p>— Це він тобі подарував? Тоді знай: такий камінь не лишають собі. Його несуть у гори. На найвищому перевалі подорожні складають каміння, кожен по одному. Туди й твій.</p>
+<p>— Від океану — горі? — спитав наречений.</p>
+<p>— Вони давно люблять одне одного, — сказав рибалка. — Тільки зустрітися не можуть. От і передають вітання.</p>
+<h4>XI. Місто на ім’я Мир</h4>
+<p class="stamp"><img src="stamp-bolivia.jpg" width="960" height="704" loading="lazy" alt="Марка «Ла-Пас»"></p>
+<p>Караван пішов угору. Повітря ставало тоншим, небо ближчим. На найвищому перевалі лежала купа каміння, і Каліма поклала зверху свій, гладенький, що ще пахнув сіллю. Гора зітхнула, і з вершини зійшов м’який сніг.</p>
+<p>А за перевалом відкрилося місто. Доми збігали схилами, як струмки, і попереду всіх стояли лами.</p>
+<p>— Сестро! — закричали вони. — Як же довго тебе не було!</p>
+<p>— Хіба я тут була?</p>
+<p>— Давно-давно. Твої предки пішли звідси на край світу. А ти повернулася.</p>
+<p>— Як зветься ваше місто? — спитав Миролюб.</p>
+<p>— Ла-Пас.</p>
+<p>Миролюб засміявся. Він упізнав своє ім’я.</p>
+<p>Тоді Каліма відкрила лист. Наречений зазирнув їй через одне плече, Сквиртовлас через друге. Там було одне слово: «Мир».</p>
+<p>— То воно вже тут! — сказала Каліма. — Навіщо ж ми йшли?</p>
+<p>— Щоб воно пройшло крізь усіх, — відповіли лами.</p>
+<p>І тут стало чути: далеко внизу шумів океан, біля білої хати грала кобза, хтось танцював у семи спідницях, а на високій горі горів ліхтар, щоб пам’ятали, куди повернутися.</p>
+<p><i>Двоє</i></p>
+</div>
+<div class="r" lang="ru">
+<p class="stamp"><img src="stamp-shlyakh.jpg" width="1200" height="880" loading="lazy" alt="Марка «Путь Калимы»: карта от Шаолиня до Ла-Паса"></p>
+<h4>I. Молодой Лес</h4>
+<p class="stamp"><img src="stamp-shaolin.jpg" width="960" height="704" loading="lazy" alt="Марка «Шаолинь»"></p>
+<p>В Молодом Лесу, у стен Шаолиня, скороход Миролюб прощался с монахами. Он пришёл учиться терпению, а уходил с караваном.</p>
+<p>— У нас тебя зовут Джан Лу, — сказал старый монах. — Каждая земля даёт своё имя тому, кто приходит с миром. Собирай их по дороге.</p>
+<p>И протянул ему письмо.</p>
+<p>— Ты почтальон. Доставь. В нём одно слово.</p>
+<p>— Кому?</p>
+<p>— Иди за солнцем. Только не цепляйся за буквы: в каждой стране слово зазвучит по-своему.</p>
+<h4>II. Вечное синее небо</h4>
+<p class="stamp"><img src="stamp-mongolia.jpg" width="960" height="704" loading="lazy" alt="Марка «Монголия»"></p>
+<p>В Монголии у костра сидели шаманы и слушали небо. Старший ударил в бубен, и из степи вышел молодой верблюд, сильный и гордый.</p>
+<p>— Небо говорит, это жених, — сказал шаман и повязал ему на шею синий хадак. — Он быстрее ветра, но не знает, куда бежать.</p>
+<p>— Я знаю, — сказал Миролюб. — На Полесье его ждут.</p>
+<p>Он положил письмо жениху в сумку.</p>
+<p>— Почему мне? — удивился тот. — Почтальон ведь ты.</p>
+<p>— А я доставляю не письма, — улыбнулся Миролюб. — Я доставляю тех, кому пора встретиться.</p>
+<h4>III. Песня в тысячу шагов</h4>
+<p class="stamp"><img src="stamp-kazakhstan.jpg" width="960" height="704" loading="lazy" alt="Марка «Казахстан»"></p>
+<p>В Казахстане по степи шла тысяча верблюдов, а впереди ехали акыны с домбрами. Жених рванулся, обогнал всех и к вечеру остался один. Тихо. Ни шага, ни песни.</p>
+<p>Он вернулся.</p>
+<p>— Быстро бежишь, — сказал старый акын. — А песню одной ногой не споёшь.</p>
+<p>И запел. Тысяча верблюдов пошла в лад, и жених услышал: караван и есть песня. Каждый шаг в ней нота, а кто отстал, того ждут, как ждут припев.</p>
+<p>Когда он научился слышать всех, акыны поставили его первым. А самый молодой акын закинул домбру за спину и пошёл следом: на свадьбе без песни нельзя.</p>
+<h4>IV. Стол у дороги</h4>
+<p class="stamp"><img src="stamp-caucasus.jpg" width="960" height="704" loading="lazy" alt="Марка «Кавказ»"></p>
+<p>Переплыли Каспий. За ним поднялись горы. У дороги стоял длинный стол, а за ним сидели старики, такие древние, что горы звали их по имени.</p>
+<p>— Садитесь, — сказал тамада. — Куда спешите?</p>
+<p>— Несу слово, — ответил жених. — Боюсь опоздать.</p>
+<p>Старики засмеялись.</p>
+<p>— Мне сто двадцать лет, — сказал тамада. — И я ни разу не опоздал туда, где меня ждут.</p>
+<p>Он поднял рог:</p>
+<p>— За тех, кто в пути! И за ту, что ждёт!</p>
+<h4>V. Белая хата</h4>
+<p class="stamp"><img src="stamp-ukraine.jpg" width="960" height="704" loading="lazy" alt="Марка «Калима», Полесье"></p>
+<p>На Полесье, у белой хаты, сидел Сквиртовлас и тихо наигрывал. Он берёг место, пока друг ходил по свету. Рядом стояла белая верблюдица Калима и слушала. Вдруг она подняла голову.</p>
+<p>— Идут, — понял Сквиртовлас. Они с Калимой давно говорили сердцем.</p>
+<p>Из-за леса вышел караван. Впереди шёл Миролюб, а за ним жених с синим хадаком на шее.</p>
+<p>— Сберёг? — спросил Миролюб.</p>
+<p>— Сберёг, — ответил Сквиртовлас. — Привёл?</p>
+<p>— Привёл.</p>
+<p>И друзья обнялись. А Калима смотрела на жениха.</p>
+<p>— Долго же ты шёл, — сказала она.</p>
+<p>— Я бы прибежал раньше. Но тогда пришёл бы один.</p>
+<p>Она посмотрела ему за спину. Там стоял весь караван, и никто не отстал.</p>
+<p>— Я принёс слово, — сказал жених. — Только не знаю, кому.</p>
+<p>— А меня зовут Калима. На языке пустыни это и значит «слово».</p>
+<p>Он склонил голову и отдал ей письмо и синий хадак.</p>
+<p>— А как зовут тебя? — спросила она.</p>
+<p>— Не знаю. В степи меня звали просто «жених».</p>
+<p>Калима подошла и шепнула ему на ухо имя. Какое, слышал только Сквиртовлас. Но он улыбнулся и никому не сказал.</p>
+<p>На свадьбе акын ударил по струнам домбры, Сквиртовлас подхватил. Играли хорошо, а всё будто не хватало одного голоса. И тут на дороге показался старик с кобзой.</p>
+<p>— Я шёл мимо, — сказал кобзарь. — Да песня позвала.</p>
+<p>Он сел между ними, и песня стала целой.</p>
+<p>Три дня гуляло село. На четвёртый Миролюб сказал:</p>
+<p>— Ну что, брат, поехали дальше?</p>
+<p>Сквиртовлас оглянулся на хату.</p>
+<p>— А кто останется?</p>
+<p>— Я, — сказал кобзарь. — Меня сюда песня привела. Пусть тут и живёт, а я при ней.</p>
+<p>— Теперь понесём вместе, — сказала Калима и взяла письмо.</p>
+<h4>VI. Драгобрат</h4>
+<p class="stamp"><img src="stamp-dragobrat.jpg" width="960" height="704" loading="lazy" alt="Марка «Драгобрат»"></p>
+<p>Дорога стала подниматься. Начались Карпаты. Сначала пропали поля, потом кончился лес, а потом кончилась и сама дорога. Остались снег, облака и гора.</p>
+<p>— Здесь кто-нибудь живёт? — спросил жених. Он родился в степи и никогда не ходил так высоко.</p>
+<p>— Живёт, — сказал Миролюб. — Видишь огонёк?</p>
+<p>Наверху, под самым небом, светилось окно. На пороге стоял Орий и держал фонарь.</p>
+<p>— Я зажигаю его каждый вечер, — сказал он. — Вдруг кто-то идёт.</p>
+<p>— И часто приходят? — спросил жених.</p>
+<p>— Караван — первый раз. Но фонарь-то не знает, кого ждёт. Он просто светит.</p>
+<p>Орий открыл все двери. Верблюдам постелил сена, людям налил горячего чаю с горными травами. Не спросил ни откуда они, ни надолго ли.</p>
+<p>— Сколько мы тебе должны? — спросили утром погонщики.</p>
+<p>— Как зовётся моя гора? — спросил в ответ Орий.</p>
+<p>— Драгобрат.</p>
+<p>— Вот и ответ. Разве дорогой брат платит в доме брата?</p>
+<p>Жених долго смотрел вниз. Отсюда было видно всё: и степь, откуда он пришёл, и край земли, куда они шли.</p>
+<p>— Теперь я понял, зачем нужны горы, — сказал он. — Чтобы увидеть, что дорога одна.</p>
+<p>Орий вышел проводить их с фонарём, хотя уже рассвело.</p>
+<p>— А фонарь зачем? — удивилась Калима.</p>
+<p>— Чтобы вы знали, куда вернуться.</p>
+<h4>VII. Ресницы Калимы</h4>
+<p class="stamp"><img src="stamp-spain.jpg" width="960" height="704" loading="lazy" alt="Марка «Калима», ветер с песком"></p>
+<p>В Испании небо стало рыжим. Навстречу каравану летел ветер, полный песка. Мельницы махали крыльями, люди закрывали лица руками.</p>
+<p>— Я Калима! — гудел ветер. — Я несу пески!</p>
+<p>— И я Калима, — ответила белая верблюдица. — Я несу слово.</p>
+<p>Ветер растерялся и закружил на месте.</p>
+<p>— Не сердись на них, — сказал он тише. — Я не хочу зла. Я просто не умею нести иначе. От меня все закрывают глаза.</p>
+<p>— А я от тебя не закрываю. Посмотри.</p>
+<p>Ветер заглянул ей в глаза. Вокруг них росли ресницы, длинные и густые, как тростник у реки. Песок ложился на них и тихо осыпался, а глаза смотрели ясно.</p>
+<p>Тогда Калима поднялась на холм, выше мельниц, и медленно опустила ресницы. И тень от них легла на всю Испанию: на поля, на белые дома, на детей, что бежали из школы.</p>
+<p>— Пусть песок пролетит мимо ваших глаз, — сказала она. — Пусть глаза ваши видят далеко, а сердце ещё дальше.</p>
+<p>Люди убрали руки от лиц. Песок летел, золотой на солнце, и никому не попадал в глаза. И все впервые увидели, какой он красивый.</p>
+<p>С тех пор в Испании, когда приходит рыжий ветер, бабушки говорят детям:</p>
+<p>— Не бойся. Это Калима моргнула.</p>
+<p>А ветер пошёл за караваном, тихий и попутный. Он нёс пески до самого океана и там, в Назаре, бережно положил их на берег.</p>
+<h4>VIII. Седьмая волна</h4>
+<p class="stamp"><img src="stamp-nazare.jpg" width="960" height="704" loading="lazy" alt="Марка «Калма», Назаре"></p>
+<p>В Назаре на песке сидели рыбачки. На каждой было семь синих юбок: по одной на каждую волну, что приходит с океана. Они сидели рядом, смотрели на воду и считали:</p>
+<p>— Первая волна. Вторая. Третья…</p>
+<p>Так считали их матери и бабушки. На седьмой волне море затихает, и тогда лодка может вернуться домой.</p>
+<p>— Кого вы ждёте? — спросила Калима.</p>
+<p>— Своих, — ответила самая старая. — Я жду с тех пор, как мои косы были чёрными. Мне говорят: хватит. А я не умею хватит. Я умею ждать.</p>
+<p>Калима легла рядом с ней на тёплый песок. Ветер, что шёл за караваном от самой Испании, лёг у её ног и уснул. И стало так тихо, как не бывало в Назаре никогда.</p>
+<p>— Первая волна, — прошептали рыбачки. — Вторая…</p>
+<p>Седьмая волна не пришла. Океан стал гладким, как зеркало.</p>
+<p>— Calma, — сказала старая рыбачка. — Покой.</p>
+<p>— Я принесла вам весть, — сказала Калима. — Кто искренне ждал, тот дождался.</p>
+<p>И на гладкой воде, там, где солнце касается океана, показался парус. Белый, сложенный, как письмо.</p>
+<p>Старая рыбачка поднялась первой. Она узнала своего раньше, чем увидела, как узнают шаги за дверью. Моряк сошёл на берег, седой, как она.</p>
+<p>— Долго же ты плыл, — сказала она.</p>
+<p>— Я плыл на твой голос. Ты каждый день считала волны, а я считал вместе с тобой.</p>
+<p>И к каждой, кто ждал, пришёл её моряк. На берегу смеялись, плакали и танцевали, и семь синих юбок кружились, как семь волн.</p>
+<p>А к Миролюбу подбежали дети.</p>
+<p>— Ты кто? — спросили они.</p>
+<p>— Почтальон. Несу мир.</p>
+<p>— Значит, ты Лусиану да Пас, — решили дети. — Свет и мир.</p>
+<p>Утром моряки сказали каравану:</p>
+<p>— Корабль наш теперь свободен. Мы дома. Берите его, вам ведь дальше.</p>
+<h4>IX. Ладонь океана</h4>
+<p class="stamp"><img src="stamp-ocean.jpg" width="960" height="704" loading="lazy" alt="Марка «Через океан»"></p>
+<p>Корабль стоял у берега, но Калима не спешила. Она подошла к самой воде и поклонилась.</p>
+<p>— Здравствуй, Океан. Нас много: верблюды, погонщики, песни, одно письмо и один уснувший ветер. Можно нам к тебе?</p>
+<p>За ней поклонился жених, за женихом Миролюб и Сквиртовлас, а за ними весь караван.</p>
+<p>Океан видел много кораблей. Одни его боялись, другие с ним спорили, третьи хотели победить. А чтобы вот так, всем домом, пришли и поздоровались, такого он не помнил.</p>
+<p>Он тихонько вздохнул, и первая волна коснулась Калиминых ног. Она была тёплая.</p>
+<p>— Входите, — сказал Океан.</p>
+<p>И подставил кораблю ладонь.</p>
+<p>Он ничего не раздвигал и ничем не гремел. Просто нёс, как несут спящего ребёнка из одной комнаты в другую: мягко, чтобы не разбудить. Большие волны ступали на цыпочках. Маленькие подбегали к борту посмотреть на верблюдов и убегали рассказывать дальше.</p>
+<p>Ночью звёзды легли на воду, и не понять было, где кончается океан и начинается небо.</p>
+<p>— Я думал, у него нет берегов, — прошептал жених.</p>
+<p>— Есть, — сказала Калима. — Он держит оба за руки.</p>
+<p>Океан услышал и улыбнулся. От этой улыбки корабль чуть качнуло, как колыбель.</p>
+<p>Так и донёс он их, от порта до порта, от ладони до ладони. А у другого берега поправил волной парус, как поправляют воротник, провожая в дорогу.</p>
+<p>— Спасибо, — сказала Калима. — Чем тебя отблагодарить?</p>
+<p>— Ты поздоровалась, — ответил Океан.</p>
+<p>И напоследок выкатил к её ногам маленький гладкий камень. Он обтачивал его тысячу лет и всё не знал, для кого.</p>
+<h4>X. Камень для горы</h4>
+<p class="stamp"><img src="stamp-callao.jpg" width="960" height="704" loading="lazy" alt="Марка «Кальяо»"></p>
+<p>В гавани Кальяо качались рыбаки на лодках из тростника. Сидели на них верхом, как на лошадках, и каждый, прежде чем взмахнуть веслом, шептал океану: «Здравствуй».</p>
+<p>— Вы тоже здороваетесь! — обрадовалась Калима.</p>
+<p>— А как же, — сказал старый рыбак. — Он сегодня с рассвета тихий. Мы сразу поняли: несёт кого-то дорогого.</p>
+<p>Он увидел у её ног гладкий камень и снял шапку.</p>
+<p>— Это он тебе подарил? Тогда знай: такой камень не оставляют себе. Его несут в горы. На самом высоком перевале путники складывают камни, каждый по одному. Туда и твой.</p>
+<p>— От океана — горе? — спросил жених.</p>
+<p>— Они давно любят друг друга, — сказал рыбак. — Только встретиться не могут. Вот и передают приветы.</p>
+<h4>XI. Город по имени Мир</h4>
+<p class="stamp"><img src="stamp-bolivia.jpg" width="960" height="704" loading="lazy" alt="Марка «Ла-Пас»"></p>
+<p>Караван пошёл вверх. Воздух становился тоньше, небо ближе. На самом высоком перевале лежала груда камней, и Калима положила сверху свой, гладкий, ещё пахнущий солью. Гора вздохнула, и с вершины сошёл мягкий снег.</p>
+<p>А за перевалом открылся город. Дома сбегали по склонам, как ручьи, и впереди всех стояли ламы.</p>
+<p>— Сестра! — закричали они. — Как же долго тебя не было!</p>
+<p>— Разве я здесь была?</p>
+<p>— Давно-давно. Твои предки ушли отсюда на край света. А ты вернулась.</p>
+<p>— Как называется ваш город? — спросил Миролюб.</p>
+<p>— Ла-Пас.</p>
+<p>Миролюб засмеялся. Он узнал своё имя.</p>
+<p>Тогда Калима открыла письмо. Жених заглянул ей через одно плечо, Сквиртовлас через другое. Там было одно слово: «Мир».</p>
+<p>— Так оно уже здесь! — сказала Калима. — Зачем же мы шли?</p>
+<p>— Чтобы оно прошло через всех, — ответили ламы.</p>
+<p>И тут стало слышно: далеко внизу шумел океан, у белой хаты играла кобза, кто-то танцевал в семи юбках, а на высокой горе горел фонарь, чтобы помнили, куда вернуться.</p>
+<p><i>Двое</i></p>
+</div>
+<div class="e" lang="en">
+<p class="stamp"><img src="stamp-shlyakh.jpg" width="1200" height="880" loading="lazy" alt="The “Kalima’s Way” stamp: a map from Shaolin to La Paz"></p>
+<h4>I. The Young Forest</h4>
+<p class="stamp"><img src="stamp-shaolin.jpg" width="960" height="704" loading="lazy" alt="“Shaolin” stamp"></p>
+<p>In the Young Forest, by the walls of Shaolin, the fast walker Myroliub was saying goodbye to the monks. He had come to learn patience, and he was leaving with a caravan.</p>
+<p>— Here we call you Jan Lu, — said the old monk. — Every land gives its own name to one who comes in peace. Gather them along the way.</p>
+<p>And he held out a letter.</p>
+<p>— You are a postman. Deliver it. There is one word inside.</p>
+<p>— To whom?</p>
+<p>— Follow the sun. Only don’t cling to the letters: in every country the word will sound its own way.</p>
+<h4>II. The Eternal Blue Sky</h4>
+<p class="stamp"><img src="stamp-mongolia.jpg" width="960" height="704" loading="lazy" alt="“Mongolia” stamp"></p>
+<p>In Mongolia the shamans sat by the fire and listened to the sky. The eldest struck his drum, and out of the steppe came a young camel, strong and proud.</p>
+<p>— The sky says this is a bridegroom, — said the shaman, and he tied a blue khadag around the camel’s neck. — He is faster than the wind, but he does not know where to run.</p>
+<p>— I know, — said Myroliub. — They are waiting for him in Polissia.</p>
+<p>He put the letter in the bridegroom’s bag.</p>
+<p>— Why me? — the camel wondered. — You are the postman.</p>
+<p>— But I don’t deliver letters, — smiled Myroliub. — I deliver those whose time has come to meet.</p>
+<h4>III. A Song a Thousand Steps Long</h4>
+<p class="stamp"><img src="stamp-kazakhstan.jpg" width="960" height="704" loading="lazy" alt="“Kazakhstan” stamp"></p>
+<p>In Kazakhstan a thousand camels were crossing the steppe, and ahead of them rode the akyns with their dombras. The bridegroom dashed forward, overtook them all, and by evening he was alone. Silence. Not a step, not a song.</p>
+<p>He came back.</p>
+<p>— You run fast, — said an old akyn. — But you can’t sing a song with one foot.</p>
+<p>And he began to sing. A thousand camels fell into step, and the bridegroom heard it: the caravan is the song. Every step in it is a note, and whoever falls behind is waited for, as one waits for the chorus.</p>
+<p>When he had learned to hear them all, the akyns put him at the front. And the youngest akyn slung his dombra over his back and followed: there can be no wedding without a song.</p>
+<h4>IV. The Table by the Road</h4>
+<p class="stamp"><img src="stamp-caucasus.jpg" width="960" height="704" loading="lazy" alt="“Caucasus” stamp"></p>
+<p>They sailed across the Caspian. Beyond it rose the mountains. By the road stood a long table, and at it sat old men so ancient that the mountains called them by name.</p>
+<p>— Sit down, — said the toastmaster. — Where are you hurrying to?</p>
+<p>— I am carrying a word, — answered the bridegroom. — I’m afraid of being late.</p>
+<p>The old men laughed.</p>
+<p>— I am a hundred and twenty years old, — said the toastmaster. — And I have never once been late to a place where I was awaited.</p>
+<p>He raised his horn:</p>
+<p>— To those on the road! And to the one who waits!</p>
+<h4>V. The White House</h4>
+<p class="stamp"><img src="stamp-ukraine.jpg" width="960" height="704" loading="lazy" alt="“Kalima” stamp, Polissia"></p>
+<p>In Polissia, by a white house, sat Skvirtovlas, playing softly. He was keeping the place while his friend walked the world. Beside him stood Kalima, the white camel, listening. Suddenly she raised her head.</p>
+<p>— They’re coming, — Skvirtovlas understood. He and Kalima had long spoken heart to heart.</p>
+<p>From behind the forest came the caravan. Myroliub walked in front, and behind him the bridegroom with the blue khadag around his neck.</p>
+<p>— Did you keep it safe? — asked Myroliub.</p>
+<p>— I did, — answered Skvirtovlas. — Did you bring him?</p>
+<p>— I did.</p>
+<p>And the friends embraced. But Kalima was looking at the bridegroom.</p>
+<p>— You took a long time, — she said.</p>
+<p>— I could have come running sooner. But then I would have come alone.</p>
+<p>She looked behind him. There stood the whole caravan, and no one had fallen behind.</p>
+<p>— I have brought a word, — said the bridegroom. — Only I don’t know for whom.</p>
+<p>— My name is Kalima. In the language of the desert, that means “word”.</p>
+<p>He bowed his head and gave her the letter and the blue khadag.</p>
+<p>— And what is your name? — she asked.</p>
+<p>— I don’t know. In the steppe they just called me “bridegroom”.</p>
+<p>Kalima came close and whispered a name in his ear. Only Skvirtovlas heard it. But he smiled and told no one.</p>
+<p>At the wedding the akyn struck the strings of his dombra, and Skvirtovlas joined in. They played well, and yet one voice seemed to be missing. Just then an old man with a kobza appeared on the road.</p>
+<p>— I was passing by, — said the kobzar. — But the song called me.</p>
+<p>He sat down between them, and the song became whole.</p>
+<p>For three days the village celebrated. On the fourth Myroliub said:</p>
+<p>— Well, brother, shall we go on?</p>
+<p>Skvirtovlas looked back at the house.</p>
+<p>— And who will stay?</p>
+<p>— I will, — said the kobzar. — A song brought me here. Let it live here, and I will live beside it.</p>
+<p>— Now we’ll carry it together, — said Kalima, and she took the letter.</p>
+<h4>VI. Drahobrat</h4>
+<p class="stamp"><img src="stamp-dragobrat.jpg" width="960" height="704" loading="lazy" alt="“Drahobrat” stamp"></p>
+<p>The road began to climb. The Carpathians had begun. First the fields disappeared, then the forest ended, and then the road itself ended. Only snow, clouds and the mountain were left.</p>
+<p>— Does anyone live here? — asked the bridegroom. He was born in the steppe and had never walked so high.</p>
+<p>— Someone does, — said Myroliub. — Do you see the light?</p>
+<p>High up, just under the sky, a window was glowing. On the doorstep stood Oriy, holding a lantern.</p>
+<p>— I light it every evening, — he said. — In case someone is on the way.</p>
+<p>— And do they come often? — asked the bridegroom.</p>
+<p>— A caravan — never before. But the lantern doesn’t know whom it’s waiting for. It simply shines.</p>
+<p>Oriy opened every door. He spread hay for the camels and poured the people hot tea with mountain herbs. He asked neither where they came from nor how long they would stay.</p>
+<p>— How much do we owe you? — the drivers asked in the morning.</p>
+<p>— What is my mountain called? — Oriy asked in reply.</p>
+<p>— Drahobrat. Dear Brother.</p>
+<p>— There’s your answer. Does a dear brother pay in his brother’s house?</p>
+<p>The bridegroom looked down for a long time. From here he could see everything: the steppe he had come from and the edge of the earth where they were going.</p>
+<p>— Now I understand what mountains are for, — he said. — To see that the road is one.</p>
+<p>Oriy came out to see them off with his lantern, though it was already light.</p>
+<p>— Why the lantern? — wondered Kalima.</p>
+<p>— So that you know where to return.</p>
+<h4>VII. Kalima’s Eyelashes</h4>
+<p class="stamp"><img src="stamp-spain.jpg" width="960" height="704" loading="lazy" alt="“Kalima” stamp, the sand wind"></p>
+<p>In Spain the sky turned russet. A wind full of sand came flying towards the caravan. The windmills waved their sails, and people covered their faces with their hands.</p>
+<p>— I am Calima! — roared the wind. — I carry the sands!</p>
+<p>— I am Kalima too, — answered the white camel. — I carry the word.</p>
+<p>The wind was taken aback and began circling on the spot.</p>
+<p>— Don’t be angry with them, — it said more quietly. — I mean no harm. I just don’t know how to carry things any other way. Everyone shuts their eyes to me.</p>
+<p>— I don’t shut mine. Look.</p>
+<p>The wind looked into her eyes. Around them grew eyelashes, long and thick as reeds by a river. The sand settled on them and quietly fell away, and her eyes stayed clear.</p>
+<p>Then Kalima climbed a hill, higher than the windmills, and slowly lowered her lashes. And their shadow fell across all of Spain: on the fields, on the white houses, on the children running home from school.</p>
+<p>— May the sand fly past your eyes, — she said. — May your eyes see far, and your heart farther still.</p>
+<p>People took their hands from their faces. The sand flew by, golden in the sun, and got into no one’s eyes. And for the first time everyone saw how beautiful it was.</p>
+<p>Ever since, when the russet wind comes to Spain, grandmothers tell the children:</p>
+<p>— Don’t be afraid. It’s only Kalima blinking.</p>
+<p>And the wind followed the caravan, quiet and fair. It carried the sands all the way to the ocean, and there, in Nazaré, gently laid them on the shore.</p>
+<h4>VIII. The Seventh Wave</h4>
+<p class="stamp"><img src="stamp-nazare.jpg" width="960" height="704" loading="lazy" alt="“Calma” stamp, Nazaré"></p>
+<p>In Nazaré the fishermen’s wives sat on the sand. Each wore seven blue skirts, one for every wave that comes from the ocean. They sat side by side, looked at the water and counted:</p>
+<p>— First wave. Second. Third…</p>
+<p>So their mothers and grandmothers had counted. On the seventh wave the sea grows calm, and then a boat can come home.</p>
+<p>— Whom are you waiting for? — asked Kalima.</p>
+<p>— Our own, — answered the oldest. — I have been waiting since my braids were black. They tell me: enough. But I don’t know how to do enough. I know how to wait.</p>
+<p>Kalima lay down beside her on the warm sand. The wind that had followed the caravan all the way from Spain lay down at her feet and fell asleep. And it grew quieter than it had ever been in Nazaré.</p>
+<p>— First wave, — whispered the women. — Second…</p>
+<p>The seventh wave did not come. The ocean became as smooth as a mirror.</p>
+<p>— Calma, — said the old woman. — Peace.</p>
+<p>— I have brought you news, — said Kalima. — Whoever waited with a true heart has waited long enough.</p>
+<p>And on the smooth water, where the sun touches the ocean, a sail appeared. White, and folded like a letter.</p>
+<p>The old woman rose first. She knew her man before she saw him, as one knows footsteps behind a door. The sailor stepped ashore, as grey as she was.</p>
+<p>— You sailed a long time, — she said.</p>
+<p>— I sailed to your voice. Every day you counted the waves, and I counted with you.</p>
+<p>And to every woman who had waited, her sailor came. On the shore they laughed and wept and danced, and seven blue skirts whirled like seven waves.</p>
+<p>Then the children ran up to Myroliub.</p>
+<p>— Who are you? — they asked.</p>
+<p>— A postman. I bring peace.</p>
+<p>— Then you are Luciano da Paz, — the children decided. — Light and peace.</p>
+<p>In the morning the sailors said to the caravan:</p>
+<p>— Our ship is free now. We are home. Take it, you still have a way to go.</p>
+<h4>IX. The Palm of the Ocean</h4>
+<p class="stamp"><img src="stamp-ocean.jpg" width="960" height="704" loading="lazy" alt="“Across the Ocean” stamp"></p>
+<p>The ship stood by the shore, but Kalima did not hurry. She went to the water’s edge and bowed.</p>
+<p>— Hello, Ocean. There are many of us: camels, drivers, songs, one letter and one sleeping wind. May we come to you?</p>
+<p>After her bowed the bridegroom, after him Myroliub and Skvirtovlas, and after them the whole caravan.</p>
+<p>The Ocean had seen many ships. Some had feared him, others had argued with him, others had wanted to conquer him. But for a whole household to come like this and say hello: that he could not remember.</p>
+<p>He sighed softly, and the first wave touched Kalima’s feet. It was warm.</p>
+<p>— Come in, — said the Ocean.</p>
+<p>And he held out his palm to the ship.</p>
+<p>He parted nothing and thundered at nothing. He simply carried them, as one carries a sleeping child from one room to another: gently, so as not to wake it. The big waves walked on tiptoe. The little ones ran up to the side to look at the camels and ran off to tell the others.</p>
+<p>At night the stars lay down on the water, and there was no telling where the ocean ended and the sky began.</p>
+<p>— I thought he had no shores, — whispered the bridegroom.</p>
+<p>— He does, — said Kalima. — He holds them both by the hand.</p>
+<p>The Ocean heard and smiled. At that smile the ship rocked a little, like a cradle.</p>
+<p>And so he carried them, from port to port, from palm to palm. By the other shore he straightened the sail with a wave, as one straightens a collar when seeing someone off.</p>
+<p>— Thank you, — said Kalima. — How can we repay you?</p>
+<p>— You said hello, — answered the Ocean.</p>
+<p>And in parting he rolled a small smooth stone to her feet. He had been polishing it for a thousand years and had never known for whom.</p>
+<h4>X. A Stone for the Mountain</h4>
+<p class="stamp"><img src="stamp-callao.jpg" width="960" height="704" loading="lazy" alt="“Callao” stamp"></p>
+<p>In the harbour of Callao fishermen rocked on boats made of reeds. They rode them astride, like ponies, and each one, before dipping his paddle, whispered to the ocean: “Hello”.</p>
+<p>— You say hello too! — Kalima was glad.</p>
+<p>— Of course, — said an old fisherman. — He has been quiet since dawn today. We knew at once he was carrying someone dear.</p>
+<p>He saw the smooth stone at her feet and took off his hat.</p>
+<p>— Did he give you that? Then know this: such a stone is not for keeping. It is carried into the mountains. On the highest pass travellers pile up stones, one each. That is where yours belongs.</p>
+<p>— From the ocean — to the mountain? — asked the bridegroom.</p>
+<p>— They have loved each other for a long time, — said the fisherman. — Only they cannot meet. So they send greetings.</p>
+<h4>XI. A City Named Peace</h4>
+<p class="stamp"><img src="stamp-bolivia.jpg" width="960" height="704" loading="lazy" alt="“La Paz” stamp"></p>
+<p>The caravan went up. The air grew thinner, the sky closer. On the highest pass lay a pile of stones, and Kalima placed hers on top, smooth and still smelling of salt. The mountain sighed, and soft snow slid from its peak.</p>
+<p>And beyond the pass a city opened up. Houses ran down the slopes like streams, and in front of everyone stood the llamas.</p>
+<p>— Sister! — they cried. — How long you have been away!</p>
+<p>— Was I ever here?</p>
+<p>— Long, long ago. Your ancestors left here for the ends of the earth. And you have come back.</p>
+<p>— What is your city called? — asked Myroliub.</p>
+<p>— La Paz.</p>
+<p>Myroliub laughed. He recognised his own name.</p>
+<p>Then Kalima opened the letter. The bridegroom looked over one of her shoulders, Skvirtovlas over the other. There was one word: “Peace”.</p>
+<p>— But it is already here! — said Kalima. — Why did we walk all this way?</p>
+<p>— So that it would pass through everyone, — answered the llamas.</p>
+<p>And then they could hear it all: far below the ocean murmured, by the white house a kobza played, someone danced in seven skirts, and on a high mountain a lantern burned, so that they would remember where to return.</p>
+<p><i>The Two</i></p>
+</div>
+<div class="pt" lang="pt">
+<p class="stamp"><img src="stamp-shlyakh.jpg" width="1200" height="880" loading="lazy" alt="Selo «O Caminho da Kalima»: mapa de Shaolin a La Paz"></p>
+<h4>I. A Floresta Jovem</h4>
+<p class="stamp"><img src="stamp-shaolin.jpg" width="960" height="704" loading="lazy" alt="Selo «Shaolin»"></p>
+<p>Na Floresta Jovem, junto aos muros de Shaolin, o andarilho Myroliub despedia-se dos monges. Viera aprender a paciência e partia com uma caravana.</p>
+<p>— Aqui chamamos-te Jan Lu, — disse o velho monge. — Cada terra dá um nome a quem vem em paz. Vai-os juntando pelo caminho.</p>
+<p>E estendeu-lhe uma carta.</p>
+<p>— És carteiro. Entrega-a. Tem dentro uma só palavra.</p>
+<p>— A quem?</p>
+<p>— Segue o sol. Mas não te prendas às letras: em cada país, a palavra soará à sua maneira.</p>
+<h4>II. O Eterno Céu Azul</h4>
+<p class="stamp"><img src="stamp-mongolia.jpg" width="960" height="704" loading="lazy" alt="Selo «Mongólia»"></p>
+<p>Na Mongólia, os xamãs estavam sentados à fogueira a escutar o céu. O mais velho bateu no tambor, e da estepe saiu um jovem camelo, forte e altivo.</p>
+<p>— O céu diz que é um noivo, — disse o xamã, e atou-lhe ao pescoço um khadag azul. — É mais rápido do que o vento, mas não sabe para onde correr.</p>
+<p>— Eu sei, — disse Myroliub. — Esperam por ele na Polésia.</p>
+<p>E pôs a carta no saco do noivo.</p>
+<p>— Porquê a mim? — admirou-se ele. — O carteiro és tu.</p>
+<p>— Mas eu não entrego cartas, — sorriu Myroliub. — Entrego aqueles a quem chegou a hora de se encontrarem.</p>
+<h4>III. Uma Canção de Mil Passos</h4>
+<p class="stamp"><img src="stamp-kazakhstan.jpg" width="960" height="704" loading="lazy" alt="Selo «Cazaquistão»"></p>
+<p>No Cazaquistão, mil camelos atravessavam a estepe, e à frente iam os aquins com as suas dombras. O noivo disparou, ultrapassou todos e, ao anoitecer, viu-se sozinho. Silêncio. Nem um passo, nem uma canção.</p>
+<p>Voltou para trás.</p>
+<p>— Corres depressa, — disse um velho aquim. — Mas com um pé só não se canta uma canção.</p>
+<p>E começou a cantar. Mil camelos acertaram o passo, e o noivo ouviu: a caravana é a própria canção. Cada passo é uma nota, e por quem fica para trás espera-se, como se espera pelo refrão.</p>
+<p>Quando aprendeu a ouvir todos, os aquins puseram-no à frente. E o aquim mais novo deitou a dombra às costas e foi atrás: não há casamento sem canção.</p>
+<h4>IV. A Mesa à Beira do Caminho</h4>
+<p class="stamp"><img src="stamp-caucasus.jpg" width="960" height="704" loading="lazy" alt="Selo «Cáucaso»"></p>
+<p>Atravessaram o Cáspio. Do outro lado erguiam-se as montanhas. À beira do caminho havia uma mesa comprida e, sentados a ela, velhos tão antigos que as montanhas os tratavam pelo nome.</p>
+<p>— Sentem-se, — disse o mestre dos brindes. — Para onde vão com tanta pressa?</p>
+<p>— Levo uma palavra, — respondeu o noivo. — Tenho medo de chegar tarde.</p>
+<p>Os velhos riram-se.</p>
+<p>— Tenho cento e vinte anos, — disse o mestre dos brindes. — E nunca cheguei tarde a um lugar onde me esperassem.</p>
+<p>Ergueu o corno:</p>
+<p>— Aos que vão a caminho! E àquela que espera!</p>
+<h4>V. A Casa Branca</h4>
+<p class="stamp"><img src="stamp-ukraine.jpg" width="960" height="704" loading="lazy" alt="Selo «Kalima», Polésia"></p>
+<p>Na Polésia, junto a uma casa branca, Skvirtovlas estava sentado a tocar baixinho. Guardava o lugar enquanto o amigo andava pelo mundo. Ao lado, Kalima, a camela branca, escutava. De repente, levantou a cabeça.</p>
+<p>— Vêm aí, — percebeu Skvirtovlas. Ele e Kalima há muito que falavam com o coração.</p>
+<p>De trás da floresta saiu a caravana. À frente vinha Myroliub e, atrás dele, o noivo com o khadag azul ao pescoço.</p>
+<p>— Guardaste? — perguntou Myroliub.</p>
+<p>— Guardei, — respondeu Skvirtovlas. — Trouxeste-o?</p>
+<p>— Trouxe.</p>
+<p>E os amigos abraçaram-se. Mas Kalima olhava para o noivo.</p>
+<p>— Demoraste muito, — disse ela.</p>
+<p>— Podia ter vindo a correr mais cedo. Mas então teria vindo sozinho.</p>
+<p>Ela olhou para trás dele. Lá estava a caravana inteira, e ninguém tinha ficado para trás.</p>
+<p>— Trouxe uma palavra, — disse o noivo. — Só não sei para quem.</p>
+<p>— Eu chamo-me Kalima. Na língua do deserto, quer dizer «palavra».</p>
+<p>Ele inclinou a cabeça e entregou-lhe a carta e o khadag azul.</p>
+<p>— E tu, como te chamas? — perguntou ela.</p>
+<p>— Não sei. Na estepe chamavam-me apenas «noivo».</p>
+<p>Kalima aproximou-se e segredou-lhe um nome ao ouvido. Qual, só Skvirtovlas ouviu. Mas sorriu e não disse a ninguém.</p>
+<p>No casamento, o aquim feriu as cordas da dombra, e Skvirtovlas acompanhou-o. Tocavam bem, mas parecia faltar uma voz. Foi então que surgiu no caminho um velho com uma kobza.</p>
+<p>— Eu ia a passar, — disse o kobzar. — Mas a canção chamou-me.</p>
+<p>Sentou-se entre os dois, e a canção ficou inteira.</p>
+<p>Durante três dias a aldeia festejou. Ao quarto, Myroliub disse:</p>
+<p>— Então, irmão, seguimos viagem?</p>
+<p>Skvirtovlas olhou para a casa.</p>
+<p>— E quem fica?</p>
+<p>— Fico eu, — disse o kobzar. — Foi uma canção que me trouxe. Que ela viva aqui, e eu ao pé dela.</p>
+<p>— Agora levamo-la juntos, — disse Kalima, e pegou na carta.</p>
+<h4>VI. Drahobrat</h4>
+<p class="stamp"><img src="stamp-dragobrat.jpg" width="960" height="704" loading="lazy" alt="Selo «Drahobrat»"></p>
+<p>O caminho começou a subir. Começavam os Cárpatos. Primeiro desapareceram os campos, depois acabou a floresta e, por fim, acabou o próprio caminho. Restaram a neve, as nuvens e a montanha.</p>
+<p>— Vive aqui alguém? — perguntou o noivo. Nascera na estepe e nunca andara tão alto.</p>
+<p>— Vive, — disse Myroliub. — Vês a luzinha?</p>
+<p>Lá em cima, mesmo debaixo do céu, brilhava uma janela. À porta estava Oriy, com uma lanterna na mão.</p>
+<p>— Acendo-a todas as noites, — disse ele. — Pode vir alguém.</p>
+<p>— E vêm muitas vezes? — perguntou o noivo.</p>
+<p>— Uma caravana — é a primeira vez. Mas a lanterna não sabe por quem espera. Limita-se a brilhar.</p>
+<p>Oriy abriu todas as portas. Estendeu feno para os camelos e serviu às pessoas chá quente com ervas da montanha. Não perguntou de onde vinham nem quanto tempo ficavam.</p>
+<p>— Quanto te devemos? — perguntaram de manhã os cameleiros.</p>
+<p>— Como se chama a minha montanha? — perguntou Oriy em resposta.</p>
+<p>— Drahobrat. Querido irmão.</p>
+<p>— Aí está a resposta. Acaso um irmão querido paga em casa do irmão?</p>
+<p>O noivo ficou muito tempo a olhar lá para baixo. Dali via-se tudo: a estepe de onde viera e o fim da terra para onde iam.</p>
+<p>— Agora percebo para que servem as montanhas, — disse ele. — Para ver que o caminho é um só.</p>
+<p>Oriy saiu a despedir-se deles com a lanterna, embora já fosse dia.</p>
+<p>— E a lanterna, para quê? — admirou-se Kalima.</p>
+<p>— Para saberem aonde voltar.</p>
+<h4>VII. As Pestanas da Kalima</h4>
+<p class="stamp"><img src="stamp-spain.jpg" width="960" height="704" loading="lazy" alt="Selo «Kalima», o vento com areia"></p>
+<p>Em Espanha, o céu ficou ruivo. Ao encontro da caravana voava um vento cheio de areia. Os moinhos agitavam as velas, as pessoas tapavam o rosto com as mãos.</p>
+<p>— Eu sou a Calima! — rugia o vento. — Trago as areias!</p>
+<p>— Também eu sou Kalima, — respondeu a camela branca. — Trago a palavra.</p>
+<p>O vento ficou confuso e pôs-se a rodopiar no mesmo sítio.</p>
+<p>— Não te zangues com eles, — disse mais baixo. — Não quero mal. Só não sei levar as coisas de outra maneira. Todos fecham os olhos quando me veem.</p>
+<p>— Eu não os fecho. Olha.</p>
+<p>O vento espreitou-lhe os olhos. À volta deles cresciam pestanas, compridas e densas como os juncos à beira do rio. A areia pousava nelas e caía devagarinho, e os olhos continuavam límpidos.</p>
+<p>Então Kalima subiu a uma colina, mais alta do que os moinhos, e baixou lentamente as pestanas. E a sua sombra estendeu-se por toda a Espanha: pelos campos, pelas casas brancas, pelas crianças que saíam da escola a correr.</p>
+<p>— Que a areia passe ao lado dos vossos olhos, — disse ela. — Que os vossos olhos vejam longe, e o coração ainda mais longe.</p>
+<p>As pessoas tiraram as mãos do rosto. A areia voava, dourada ao sol, e não entrava nos olhos de ninguém. E todos viram, pela primeira vez, como era bonita.</p>
+<p>Desde então, em Espanha, quando chega o vento ruivo, as avós dizem às crianças:</p>
+<p>— Não tenhas medo. Foi a Kalima que pestanejou.</p>
+<p>E o vento foi atrás da caravana, manso e favorável. Levou as areias até ao oceano e ali, na Nazaré, pousou-as com cuidado na praia.</p>
+<h4>VIII. A Sétima Onda</h4>
+<p class="stamp"><img src="stamp-nazare.jpg" width="960" height="704" loading="lazy" alt="Selo «Calma», Nazaré"></p>
+<p>Na Nazaré, as mulheres dos pescadores estavam sentadas na areia. Cada uma vestia sete saias azuis, uma por cada onda que vem do oceano. Sentadas lado a lado, olhavam para a água e contavam:</p>
+<p>— Primeira onda. Segunda. Terceira…</p>
+<p>Assim contavam as mães e as avós. À sétima onda o mar acalma, e então o barco pode voltar a casa.</p>
+<p>— Por quem esperam? — perguntou Kalima.</p>
+<p>— Pelos nossos, — respondeu a mais velha. — Espero desde que as minhas tranças eram negras. Dizem-me: já chega. Mas eu não sei o que é já chega. Eu sei esperar.</p>
+<p>Kalima deitou-se ao lado dela na areia morna. O vento, que vinha atrás da caravana desde Espanha, deitou-se-lhe aos pés e adormeceu. E fez-se um silêncio como nunca houvera na Nazaré.</p>
+<p>— Primeira onda, — sussurraram as mulheres. — Segunda…</p>
+<p>A sétima onda não veio. O oceano ficou liso como um espelho.</p>
+<p>— Calma, — disse a velha. — Sossego.</p>
+<p>— Trago-vos uma notícia, — disse Kalima. — Quem esperou de coração chegou ao fim da espera.</p>
+<p>E na água lisa, onde o sol toca o oceano, surgiu uma vela. Branca, dobrada como uma carta.</p>
+<p>A velha foi a primeira a levantar-se. Reconheceu o seu homem antes de o ver, como se reconhecem os passos atrás da porta. O marinheiro desceu à praia, grisalho como ela.</p>
+<p>— Navegaste muito tempo, — disse ela.</p>
+<p>— Naveguei para a tua voz. Todos os dias contavas as ondas, e eu contava contigo.</p>
+<p>E a cada uma que esperara chegou o seu marinheiro. Na praia riam, choravam e dançavam, e as sete saias azuis rodopiavam como sete ondas.</p>
+<p>Então as crianças correram para Myroliub.</p>
+<p>— Quem és tu? — perguntaram.</p>
+<p>— Sou carteiro. Trago a paz.</p>
+<p>— Então és o Luciano da Paz, — decidiram as crianças. — Luz e paz.</p>
+<p>De manhã, os marinheiros disseram à caravana:</p>
+<p>— O nosso navio agora está livre. Nós estamos em casa. Levem-no, que ainda têm caminho pela frente.</p>
+<h4>IX. A Palma do Oceano</h4>
+<p class="stamp"><img src="stamp-ocean.jpg" width="960" height="704" loading="lazy" alt="Selo «Através do Oceano»"></p>
+<p>O navio estava junto à costa, mas Kalima não tinha pressa. Aproximou-se da água e fez uma vénia.</p>
+<p>— Bom dia, Oceano. Somos muitos: camelos, cameleiros, canções, uma carta e um vento adormecido. Podemos entrar?</p>
+<p>Depois dela inclinou-se o noivo, depois do noivo Myroliub e Skvirtovlas, e depois deles toda a caravana.</p>
+<p>O Oceano vira muitos navios. Uns temiam-no, outros discutiam com ele, outros queriam vencê-lo. Mas que viesse assim uma casa inteira dar os bons-dias, disso não se lembrava.</p>
+<p>Suspirou baixinho, e a primeira onda tocou os pés de Kalima. Era morna.</p>
+<p>— Entrem, — disse o Oceano.</p>
+<p>E ofereceu ao navio a palma da mão.</p>
+<p>Não abriu caminho nem trovejou. Levou-os simplesmente, como se leva uma criança adormecida de um quarto para outro: com suavidade, para não a acordar. As ondas grandes andavam em bicos de pés. As pequenas corriam até à borda para ver os camelos e fugiam a contar às outras.</p>
+<p>De noite, as estrelas deitaram-se na água, e não se percebia onde acabava o oceano e começava o céu.</p>
+<p>— Pensei que ele não tinha margens, — sussurrou o noivo.</p>
+<p>— Tem, — disse Kalima. — Leva as duas pela mão.</p>
+<p>O Oceano ouviu e sorriu. Com esse sorriso, o navio balançou um pouco, como um berço.</p>
+<p>E assim os levou, de porto em porto, de palma em palma. Junto à outra margem, ajeitou a vela com uma onda, como se ajeita a gola a quem parte.</p>
+<p>— Obrigada, — disse Kalima. — Como te podemos agradecer?</p>
+<p>— Deste-me os bons-dias, — respondeu o Oceano.</p>
+<p>E, à despedida, fez rolar até aos pés dela uma pedrinha lisa. Polia-a há mil anos e nunca soubera para quem.</p>
+<h4>X. Uma Pedra para a Montanha</h4>
+<p class="stamp"><img src="stamp-callao.jpg" width="960" height="704" loading="lazy" alt="Selo «Callao»"></p>
+<p>No porto de Callao, os pescadores balançavam em barcos de junco. Montavam-nos como cavalinhos, e cada um, antes de mergulhar o remo, sussurrava ao oceano: «Bom dia».</p>
+<p>— Também lhe dão os bons-dias! — alegrou-se Kalima.</p>
+<p>— Pois claro, — disse um velho pescador. — Hoje está manso desde a madrugada. Percebemos logo: traz alguém querido.</p>
+<p>Viu a pedra lisa aos pés dela e tirou o chapéu.</p>
+<p>— Foi ele que ta deu? Então fica a saber: uma pedra destas não se guarda. Leva-se para a montanha. No desfiladeiro mais alto, os viajantes juntam pedras, cada um a sua. É lá o lugar da tua.</p>
+<p>— Do oceano — para a montanha? — perguntou o noivo.</p>
+<p>— Amam-se há muito tempo, — disse o pescador. — Só não se podem encontrar. Por isso mandam cumprimentos.</p>
+<h4>XI. Uma Cidade Chamada Paz</h4>
+<p class="stamp"><img src="stamp-bolivia.jpg" width="960" height="704" loading="lazy" alt="Selo «La Paz»"></p>
+<p>A caravana foi subindo. O ar tornava-se mais fino, o céu mais próximo. No desfiladeiro mais alto havia um monte de pedras, e Kalima pôs a sua por cima, lisa, ainda a cheirar a sal. A montanha suspirou, e do cume desceu uma neve macia.</p>
+<p>Para lá do desfiladeiro abriu-se uma cidade. As casas corriam pelas encostas como ribeiros e, à frente de todos, estavam os lamas.</p>
+<p>— Irmã! — gritaram. — Há quanto tempo não vinhas!</p>
+<p>— Eu já estive aqui?</p>
+<p>— Há muito, muito tempo. Os teus antepassados partiram daqui para o fim do mundo. E tu voltaste.</p>
+<p>— Como se chama a vossa cidade? — perguntou Myroliub.</p>
+<p>— La Paz.</p>
+<p>Myroliub riu-se. Reconheceu o seu nome.</p>
+<p>Então Kalima abriu a carta. O noivo espreitou por cima de um ombro dela, Skvirtovlas por cima do outro. Havia uma só palavra: «Paz».</p>
+<p>— Mas ela já cá está! — disse Kalima. — Então para que caminhámos?</p>
+<p>— Para que passasse por todos, — responderam os lamas.</p>
+<p>E então ouviu-se: lá em baixo, ao longe, murmurava o oceano; junto à casa branca tocava a kobza; alguém dançava com sete saias; e numa montanha alta ardia uma lanterna, para que se lembrassem aonde voltar.</p>
+<p><i>Os Dois</i></p>
 </div>
 </div>
 </details>
