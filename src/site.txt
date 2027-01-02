@@ -2061,7 +2061,7 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 </div>
 </details>
 <details class="tale" id="tale-kalima-i-slovo">
-<summary><h3><span class="u">Каліма і слово</span><span class="r">Калима и слово</span><span class="e">Kalima and the Word</span><span class="pt">Kalima e a Palavra</span></h3><p><span class="u">Казка про шлях зі сходу на захід, з марками до кожної глави</span><span class="r">Сказка о пути с востока на запад, с марками к каждой главе</span><span class="e">A tale of a journey from east to west, with a stamp for every chapter</span><span class="pt">Um conto sobre o caminho de leste para oeste, com um selo para cada capítulo</span></p><b class="more"><span class="u">Читати казку</span><span class="r">Читать сказку</span><span class="e">Read the tale</span><span class="pt">Ler o conto</span></b><b class="less"><span class="u">Згорнути</span><span class="r">Свернуть</span><span class="e">Close</span><span class="pt">Fechar</span></b></summary>
+<summary><h3><span class="u">Каліма і слово</span><span class="r">Калима и слово</span><span class="e">Kalima and the Word</span><span class="pt">Kalima e a Palavra</span></h3><p><span class="u">Казка про шлях зі сходу на захід, з марками до кожної глави</span><span class="r">Сказка о пути с востока на запад, с марками к каждой главе</span><span class="e">A tale of a journey from east to west, with a stamp for every chapter</span><span class="pt">Um conto sobre o caminho de leste para oeste, com um selo para cada capítulo</span></p><p><i><span class="u">Жанр «І»</span><span class="r">Жанр «И»</span><span class="e">The “І” Genre</span><span class="pt">O género «І»</span></i></p><b class="more"><span class="u">Читати казку</span><span class="r">Читать сказку</span><span class="e">Read the tale</span><span class="pt">Ler o conto</span></b><b class="less"><span class="u">Згорнути</span><span class="r">Свернуть</span><span class="e">Close</span><span class="pt">Fechar</span></b></summary>
 <div class="txt">
 <div class="u" lang="uk">
 <p class="stamp"><img src="stamp-shlyakh.jpg" width="1200" height="880" loading="lazy" alt="Марка «Шлях Каліми»: карта від Шаоліня до Ла-Паса"></p>
@@ -2706,6 +2706,103 @@ footer{background:var(--blue);color:rgba(255,255,255,.85);font-size:14px;padding
 <p>— Para que passasse por todos, — responderam os lamas.</p>
 <p>E então ouviu-se: lá em baixo, ao longe, murmurava o oceano; junto à casa branca tocava a kobza; alguém dançava com sete saias; e numa montanha alta ardia uma lanterna, para que se lembrassem aonde voltar.</p>
 <p><i>Os Dois</i></p>
+</div>
+</div>
+</details>
+<details class="tale" id="genre-i">
+<summary><h3><span class="u">Жанр «І»</span><span class="r">Жанр «И»</span><span class="e">The “І” Genre</span><span class="pt">O género «І»</span></h3><p><span class="u">Жанр, у якому написано «Каліму і слово»</span><span class="r">Жанр, в котором написана «Калима и слово»</span><span class="e">The genre in which “Kalima and the Word” is written</span><span class="pt">O género em que foi escrito «Kalima e a Palavra»</span></p><b class="more"><span class="u">Читати про жанр</span><span class="r">Читать о жанре</span><span class="e">Read about the genre</span><span class="pt">Ler sobre o género</span></b><b class="less"><span class="u">Згорнути</span><span class="r">Свернуть</span><span class="e">Collapse</span><span class="pt">Recolher</span></b></summary>
+<div class="txt">
+<div class="u" lang="uk">
+<p>Є найкоротша літера, яка робить найбільшу роботу. Вона стоїть між словами і тримає їх разом. Небо і земля. Чоловік і жінка. Любов і добробут. Приберіть її, і залишаться два самотні слова. Поверніть, і з’явиться світ.</p>
+<p>Жанр «І» починається там, де закінчується «або». Нас довго вчили обирати: серце або розум, дух або достаток, своє або чуже. Жанр «І» пропонує третє: зустріч.</p>
+<p>У цій зустрічі ніхто не розчиняється. Небо залишається небом, земля залишається землею, а між ними з’являється обрій, і до нього хочеться йти.</p>
+<h4>Перемогти не можна, можна тільки не програти</h4>
+<p>Перемога вимагає, щоб поруч хтось упав. Тієї миті переможець залишається сам: той, з ким він міг зустрітися, тепер переможений. Тому всяка перемога над іншим уже трохи програш.</p>
+<p>Не програти означає зберегти себе, не зрадити істину і не втратити того, хто навпроти. Майстер не дає зламати себе і не ламає іншого. Так народжується незламність: битви немає, бо немає ворога.</p>
+<p>Програти можна наодинці. Не програти можна тільки вдвох.</p>
+<h4>Як упізнати жанр «І»</h4>
+<ol>
+<li>У ньому завжди двоє: дві людини, два начала, два береги.</li>
+<li>У ньому немає переможця і немає переможеного. Історія рухається до зустрічі.</li>
+<li>У ньому є той, хто з’єднує: поштар, міст, дорога, лист, пісня.</li>
+<li>Наприкінці народжується третє: дитя, дім, справа, мир.</li>
+</ol>
+<h4>Де він живе</h4>
+<p>В оповіданні, вірші, пісні, картині, фільмі або в самій зустрічі двох людей. Важливо одне: після неї між двома стало менше відстані.</p>
+<h4>Навіщо він світові</h4>
+<p>Світ уміє розділяти. Жанр «І» вчить з’єднувати. Він каже кожному: залишайся собою і простягни руку.</p>
+<p>Ми даруємо світові розуміння. Воно вміщується в одну літеру.</p>
+<p><i>Двоє</i></p>
+<p><a href="/manifest/">Маніфест жанру «І»</a></p>
+</div>
+<div class="r" lang="ru">
+<p>Есть самая короткая буква, которая делает самую большую работу. Она стоит между словами и держит их вместе. Небо и земля. Мужчина и женщина. Любовь и благополучие. Уберите её, и останутся два одиноких слова. Верните, и появится мир.</p>
+<p>Жанр «И» начинается там, где заканчивается «или». Нас долго учили выбирать: сердце или разум, дух или достаток, своё или чужое. Жанр «И» предлагает третье: встречу.</p>
+<p>В этой встрече никто не растворяется. Небо остаётся небом, земля остаётся землёй, а между ними появляется горизонт, и к нему хочется идти.</p>
+<h4>Победить нельзя, можно только не проиграть</h4>
+<p>Победа требует, чтобы рядом кто-то упал. В эту минуту победитель остаётся один: тот, с кем он мог встретиться, теперь побеждён. Поэтому всякая победа над другим уже немного проигрыш.</p>
+<p>Не проиграть значит сохранить себя, не предать истину и не потерять того, кто напротив. Мастер не даёт сломать себя и не ломает другого. Так рождается несокрушимость: битвы нет, потому что нет врага.</p>
+<p>Проиграть можно в одиночку. Не проиграть можно только вдвоём.</p>
+<h4>Как узнать жанр «И»</h4>
+<ol>
+<li>В нём всегда двое: два человека, два начала, два берега.</li>
+<li>В нём нет победителя и нет побеждённого. История движется к встрече.</li>
+<li>В нём есть связующий: почтальон, мост, дорога, письмо, песня.</li>
+<li>В конце рождается третье: дитя, дом, дело, мир.</li>
+</ol>
+<h4>Где он живёт</h4>
+<p>В рассказе, стихотворении, песне, картине, фильме или в самой встрече двух людей. Важно одно: после неё между двоими стало меньше расстояния.</p>
+<h4>Зачем он миру</h4>
+<p>Мир умеет разделять. Жанр «И» учит соединять. Он говорит каждому: оставайся собой и протяни руку.</p>
+<p>Мы дарим миру понимание. Оно помещается в одну букву.</p>
+<p><i>Двое</i></p>
+<p><a href="/manifest/">Манифест жанра «И» (на украинском)</a></p>
+</div>
+<div class="e" lang="en">
+<p>There is a very short letter that does the greatest work of all: “І”, the Ukrainian word for “and”. It stands between words and holds them together. Sky and earth. Man and woman. Love and prosperity. Take it away, and two lonely words remain. Put it back, and a world appears.</p>
+<p>The “І” genre begins where “or” ends. We were long taught to choose: heart or mind, spirit or plenty, ours or theirs. The “І” genre offers a third way: a meeting.</p>
+<p>In this meeting no one dissolves. The sky remains the sky, the earth remains the earth, and between them a horizon appears that makes you want to walk towards it.</p>
+<h4>You cannot win, you can only not lose</h4>
+<p>Victory requires that someone beside you fall. At that moment the winner is left alone: the one he could have met is now defeated. So every victory over another is already a little bit of a loss.</p>
+<p>Not losing means keeping yourself whole, staying true to the truth and not losing the one who stands before you. A master does not let himself be broken and does not break the other. This is how invincibility is born: there is no battle, because there is no enemy.</p>
+<p>You can lose alone. You can only not lose together.</p>
+<h4>How to recognise the “І” genre</h4>
+<ol>
+<li>There are always two: two people, two principles, two shores.</li>
+<li>There is no winner and no loser. The story moves towards a meeting.</li>
+<li>There is someone or something that connects: a postman, a bridge, a road, a letter, a song.</li>
+<li>At the end a third is born: a child, a home, a shared work, peace.</li>
+</ol>
+<h4>Where it lives</h4>
+<p>In a story, a poem, a song, a painting, a film, or in the very meeting of two people. One thing matters: afterwards there is less distance between the two.</p>
+<h4>Why the world needs it</h4>
+<p>The world knows how to divide. The “І” genre teaches how to connect. It tells everyone: remain yourself and reach out your hand.</p>
+<p>We give the world understanding. It fits into a single letter.</p>
+<p><i>The Two</i></p>
+<p><a href="/manifest/">The “І” Genre: A Manifesto (in Ukrainian)</a></p>
+</div>
+<div class="pt" lang="pt">
+<p>Há uma letra muito curta que faz o maior dos trabalhos: «І», que em ucraniano quer dizer «e». Está entre as palavras e mantém-nas juntas. Céu e terra. Homem e mulher. Amor e prosperidade. Retirem-na, e ficam duas palavras sozinhas. Devolvam-na, e surge um mundo.</p>
+<p>O género «І» começa onde acaba o «ou». Durante muito tempo ensinaram-nos a escolher: coração ou razão, espírito ou abundância, o nosso ou o alheio. O género «І» propõe uma terceira via: o encontro.</p>
+<p>Neste encontro ninguém se dissolve. O céu continua a ser céu, a terra continua a ser terra, e entre eles surge um horizonte para o qual apetece caminhar.</p>
+<h4>Não se pode vencer, só se pode não perder</h4>
+<p>A vitória exige que alguém caia ao nosso lado. Nesse instante o vencedor fica só: aquele com quem se poderia ter encontrado está agora vencido. Por isso, toda a vitória sobre o outro já é um pouco uma derrota.</p>
+<p>Não perder significa preservar-se, não trair a verdade e não perder quem está à nossa frente. O mestre não se deixa quebrar e não quebra o outro. Assim nasce a invencibilidade: não há batalha, porque não há inimigo.</p>
+<p>Perder, pode-se perder sozinho. Não perder, só a dois.</p>
+<h4>Como reconhecer o género «І»</h4>
+<ol>
+<li>Nele há sempre dois: duas pessoas, dois princípios, duas margens.</li>
+<li>Nele não há vencedor nem vencido. A história caminha para o encontro.</li>
+<li>Nele há sempre o que une: um carteiro, uma ponte, um caminho, uma carta, uma canção.</li>
+<li>No fim nasce um terceiro: uma criança, uma casa, uma obra, a paz.</li>
+</ol>
+<h4>Onde vive</h4>
+<p>Num conto, num poema, numa canção, num quadro, num filme ou no próprio encontro de duas pessoas. Só uma coisa importa: depois dele, há menos distância entre os dois.</p>
+<h4>Para que serve ao mundo</h4>
+<p>O mundo sabe separar. O género «І» ensina a unir. Diz a cada um: continua a ser tu próprio e estende a mão.</p>
+<p>Oferecemos ao mundo compreensão. Cabe numa só letra.</p>
+<p><i>Os Dois</i></p>
+<p><a href="/manifest/">O género «І». Manifesto (em ucraniano)</a></p>
 </div>
 </div>
 </details>
